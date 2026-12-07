@@ -8,13 +8,13 @@
     <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
     <style>
         body { font-family: 'Outfit', sans-serif; background-color: #0B0D0C; color: #F3F4F6; }
-        .emerald-glow { box-shadow: 0 0 25px rgba(16, 185, 129, 0.15); }
+        .emerald-glow { box-shadow: 0 0 25px rgba(16, 185, 129, 0.18); }
     </style>
 </head>
-<body class="bg-[#0B0D0C] text-gray-100 min-h-screen flex flex-col justify-between selection:bg-emerald-500 selection:text-black">
+<body class="bg-[#0B0D0C] text-gray-100 min-h-screen flex flex-col justify-between pb-28 selection:bg-emerald-500 selection:text-black">
 
     <!-- HEADER -->
-    <header class="sticky top-0 z-50 bg-[#0B0D0C]/95 backdrop-blur-md border-b border-emerald-900/40">
+    <header class="sticky top-0 z-40 bg-[#0B0D0C]/95 backdrop-blur-md border-b border-emerald-900/40">
         <div class="max-w-7xl mx-auto px-4 py-4 flex flex-col md:flex-row justify-between items-center gap-4">
             <div class="flex items-center gap-3">
                 <div class="w-12 h-12 rounded-xl bg-emerald-500/10 border border-emerald-500/30 flex items-center justify-center text-emerald-400 font-extrabold text-xl shadow-lg">
@@ -37,10 +37,10 @@
     </header>
 
     <!-- MAIN CONTAINER -->
-    <main class="max-w-7xl mx-auto px-4 py-8 flex-grow w-full grid grid-cols-1 lg:grid-cols-3 gap-8">
+    <main class="max-w-7xl mx-auto px-4 py-8 flex-grow w-full">
         
         <!-- MENU LIST -->
-        <div id="menu-container" class="lg:col-span-2 space-y-12">
+        <div id="menu-container" class="space-y-12">
             
             <!-- 1. LOMITO ÁRABE -->
             <div class="menu-section bg-[#141816]/60 border border-emerald-900/40 rounded-2xl p-6 shadow-xl">
@@ -174,7 +174,7 @@
                         <div>
                             <span class="inline-block bg-emerald-500/20 text-emerald-300 border border-emerald-500/30 text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded-md mb-1">2 Sabores</span>
                             <h4 class="font-bold text-white text-sm">Pizza de 2 Sabores (Mitad y Mitad)</h4>
-                            <p class="text-xs text-gray-400 mt-0.5">El precio sin borde se calcula sumando la mitad del valor de cada sabor elegido.</p>
+                            <p class="text-xs text-gray-400 mt-0.5">Cotizada automáticamente según los 2 sabores, porciones y borde elegidos.</p>
                         </div>
                         <div class="text-left sm:text-right">
                             <span id="half-pizza-price-label" class="block text-[10px] text-gray-400">Precio:</span>
@@ -505,41 +505,65 @@
 
         </div>
 
-        <!-- CART PANEL -->
-        <div class="lg:col-span-1">
-            <div class="sticky top-28 bg-[#141816] rounded-2xl border border-emerald-900/60 p-5 shadow-2xl emerald-glow">
-                <div class="flex items-center justify-between pb-4 border-b border-emerald-900/40">
-                    <h3 class="font-bold text-lg text-white flex items-center gap-2">🛒 Tu Pedido</h3>
-                    <span id="cart-count" class="bg-emerald-500 text-black text-xs font-bold px-2.5 py-1 rounded-full">0</span>
-                </div>
+    </main>
 
-                <div id="cart-items" class="divide-y divide-emerald-900/20 max-h-80 overflow-y-auto my-4 pr-1 space-y-3">
-                    <p class="text-xs text-gray-500 text-center py-8">Tu carrito está vacío.<br>Selecciona tus platos favoritos.</p>
-                </div>
-
-                <div class="border-t border-emerald-900/40 pt-4 space-y-3">
-                    <div class="flex justify-between items-center text-sm">
-                        <span class="text-gray-400">Total estimado:</span>
-                        <span id="cart-total" class="font-bold text-lg text-emerald-400">0 GS.</span>
-                    </div>
-
-                    <div class="space-y-2 pt-2">
-                        <input type="text" id="client-name" placeholder="Tu Nombre y Apellido" class="w-full bg-[#0B0D0C] text-sm text-gray-200 placeholder-gray-500 px-3 py-2 rounded-xl border border-emerald-900/60 focus:outline-none focus:border-emerald-500">
-                        <input type="text" id="client-table" placeholder="Nro. de Mesa o 'Delivery'" class="w-full bg-[#0B0D0C] text-sm text-gray-200 placeholder-gray-500 px-3 py-2 rounded-xl border border-emerald-900/60 focus:outline-none focus:border-emerald-500">
-                    </div>
-
-                    <button onclick="sendWhatsAppOrder()" class="w-full bg-emerald-500 hover:bg-emerald-400 text-black font-bold py-3 px-4 rounded-xl transition-all shadow-lg flex items-center justify-center gap-2 text-sm uppercase tracking-wider cursor-pointer">
-                        📱 Enviar Pedido por WhatsApp
-                    </button>
-                    
-                    <button onclick="window.print()" class="w-full bg-[#0B0D0C] hover:bg-emerald-950/40 text-emerald-400 border border-emerald-900/60 font-semibold py-2 px-4 rounded-xl transition-all text-xs flex items-center justify-center gap-2 cursor-pointer">
-                        🖨️ Imprimir Menú
-                    </button>
-                </div>
+    <!-- VENTANA FLOTANTE DE CONFIRMACIÓN DE PEDIDO (POR ENCIMA DEL MENÚ EN LA PARTE INFERIOR) -->
+    <div id="order-drawer" class="fixed bottom-20 left-1/2 -translate-x-1/2 z-50 w-[calc(100%-2rem)] max-w-xl bg-[#141816] rounded-2xl border border-emerald-500/50 p-5 shadow-2xl emerald-glow hidden">
+        <div class="flex items-center justify-between pb-3 border-b border-emerald-900/40">
+            <div class="flex items-center gap-2">
+                <h3 class="font-bold text-lg text-white flex items-center gap-2">🛒 Tu Pedido</h3>
+                <span id="cart-count" class="bg-emerald-500 text-black text-xs font-bold px-2.5 py-0.5 rounded-full">0</span>
             </div>
+            <button onclick="toggleOrderDrawer(false)" aria-label="Cerrar ventana de pedido" class="text-gray-400 hover:text-white bg-[#0B0D0C] hover:bg-emerald-950/50 border border-emerald-900/50 w-8 h-8 rounded-lg flex items-center justify-center text-sm font-bold cursor-pointer">
+                ✕
+            </button>
         </div>
 
-    </main>
+        <div id="cart-items" class="divide-y divide-emerald-900/20 max-h-56 overflow-y-auto my-3 pr-1 space-y-2">
+            <p class="text-xs text-gray-500 text-center py-6">Tu carrito está vacío.<br>Selecciona tus platos favoritos.</p>
+        </div>
+
+        <div class="border-t border-emerald-900/40 pt-3 space-y-3">
+            <div class="flex justify-between items-center text-sm">
+                <span class="text-gray-400">Total estimado:</span>
+                <span id="cart-total" class="font-bold text-lg text-emerald-400">0 GS.</span>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+                <input type="text" id="client-name" placeholder="Tu Nombre y Apellido" class="w-full bg-[#0B0D0C] text-sm text-gray-200 placeholder-gray-500 px-3 py-2 rounded-xl border border-emerald-900/60 focus:outline-none focus:border-emerald-500">
+                <input type="text" id="client-table" placeholder="Nro. de Mesa o 'Delivery'" class="w-full bg-[#0B0D0C] text-sm text-gray-200 placeholder-gray-500 px-3 py-2 rounded-xl border border-emerald-900/60 focus:outline-none focus:border-emerald-500">
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-2">
+                <button onclick="sendWhatsAppOrder()" class="sm:col-span-2 w-full bg-emerald-500 hover:bg-emerald-400 text-black font-bold py-3 px-4 rounded-xl transition-all shadow-lg flex items-center justify-center gap-2 text-sm uppercase tracking-wider cursor-pointer">
+                    📱 Enviar Pedido por WhatsApp
+                </button>
+                <button onclick="window.print()" class="w-full bg-[#0B0D0C] hover:bg-emerald-950/40 text-emerald-400 border border-emerald-900/60 font-semibold py-2.5 px-3 rounded-xl transition-all text-xs flex items-center justify-center gap-1.5 cursor-pointer">
+                    🖨️ Imprimir
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- BARRA FIJA INFERIOR SIEMPRE VISIBLE SOBRE EL MENÚ -->
+    <div class="fixed bottom-0 inset-x-0 z-50 bg-[#0B0D0C]/95 backdrop-blur-md border-t border-emerald-500/40 px-4 py-3 shadow-2xl">
+        <div class="max-w-7xl mx-auto flex items-center justify-between gap-3">
+            <div class="flex items-center gap-3 min-w-0">
+                <span class="bg-emerald-500 text-black text-xs font-extrabold px-2.5 py-1 rounded-full shrink-0">
+                    🛒 <span id="bar-count">0</span>
+                </span>
+                <div class="truncate">
+                    <span class="text-[11px] text-gray-400 block leading-none">Total estimado</span>
+                    <span id="bar-total" class="font-extrabold text-emerald-400 text-sm sm:text-base">0 GS.</span>
+                </div>
+            </div>
+
+            <button onclick="toggleOrderDrawer()" class="bg-emerald-500 hover:bg-emerald-400 text-black font-extrabold text-xs sm:text-sm px-4 py-2.5 rounded-xl transition-all shadow-lg flex items-center gap-2 cursor-pointer shrink-0">
+                <span id="bar-toggle-label">Ver / Confirmar Pedido</span>
+                <span id="bar-arrow">▲</span>
+            </button>
+        </div>
+    </div>
 
     <!-- FOOTER -->
     <footer class="bg-[#101412] border-t border-emerald-900/30 py-6 mt-12 text-center text-xs text-gray-500">
@@ -549,30 +573,87 @@
     <!-- SCRIPTS -->
     <script>
         let cart = [];
+        let isDrawerOpen = false;
 
-        const pizzaBasePrices = {
-            "Muzzarella": { "8": 45000, "12": 65000 },
-            "Pepperoni": { "8": 55000, "12": 75000 },
-            "Choclo": { "8": 50000, "12": 70000 },
-            "Mexicana": { "8": 65000, "12": 80000 },
-            "Jamón y Queso": { "8": 50000, "12": 70000 },
-            "Catupollo": { "8": 65000, "12": 75000 },
-            "Napolitana": { "8": 55000, "12": 75000 },
-            "Catupiri": { "8": 60000, "12": 75000 },
-            "Panceta y Cheddar": { "8": 65000, "12": 80000 },
-            "Palmitos": { "8": 60000, "12": 75000 },
-            "Katucarne": { "8": 65000, "12": 75000 },
-            "Carnívora": { "8": 65000, "12": 80000 },
-            "Vegetariana": { "8": 60000, "12": 75000 },
-            "Champignones a la Crema": { "8": 60000, "12": 75000 },
-            "Cuatro Quesos": { "8": 60000, "12": 75000 }
+        const pizzaPricing = {
+            "Muzzarella": {
+                base: { "8": 45000, "12": 65000 },
+                crustExtra: { "8": 10000, "12": 10000 }
+            },
+            "Pepperoni": {
+                base: { "8": 55000, "12": 75000 },
+                crustExtra: { "8": 10000, "12": 10000 }
+            },
+            "Choclo": {
+                base: { "8": 50000, "12": 70000 },
+                crustExtra: { "8": 10000, "12": 10000 }
+            },
+            "Mexicana": {
+                base: { "8": 65000, "12": 80000 },
+                crustExtra: { "8": 5000, "12": 10000 }
+            },
+            "Jamón y Queso": {
+                base: { "8": 50000, "12": 70000 },
+                crustExtra: { "8": 15000, "12": 10000 }
+            },
+            "Catupollo": {
+                base: { "8": 65000, "12": 75000 },
+                crustExtra: { "8": 5000, "12": 10000 }
+            },
+            "Napolitana": {
+                base: { "8": 55000, "12": 75000 },
+                crustExtra: { "8": 10000, "12": 10000 }
+            },
+            "Catupiri": {
+                base: { "8": 60000, "12": 75000 },
+                crustExtra: { "8": 5000, "12": 10000 }
+            },
+            "Panceta y Cheddar": {
+                base: { "8": 65000, "12": 80000 },
+                crustExtra: { "8": 5000, "12": 10000 }
+            },
+            "Palmitos": {
+                base: { "8": 60000, "12": 75000 },
+                crustExtra: { "8": 5000, "12": 10000 }
+            },
+            "Katucarne": {
+                base: { "8": 65000, "12": 75000 },
+                crustExtra: { "8": 5000, "12": 15000 }
+            },
+            "Carnívora": {
+                base: { "8": 65000, "12": 80000 },
+                crustExtra: { "8": 5000, "12": 10000 }
+            },
+            "Vegetariana": {
+                base: { "8": 60000, "12": 75000 },
+                crustExtra: { "8": 5000, "12": 10000 }
+            },
+            "Champignones a la Crema": {
+                base: { "8": 60000, "12": 75000 },
+                crustExtra: { "8": 5000, "12": 10000 }
+            },
+            "Cuatro Quesos": {
+                base: { "8": 60000, "12": 75000 },
+                crustExtra: { "8": 5000, "12": 10000 }
+            }
         };
+
+        function toggleOrderDrawer(forceState = null) {
+            const drawer = document.getElementById('order-drawer');
+            const arrow = document.getElementById('bar-arrow');
+            const label = document.getElementById('bar-toggle-label');
+
+            isDrawerOpen = forceState !== null ? forceState : !isDrawerOpen;
+            drawer.classList.toggle('hidden', !isDrawerOpen);
+            arrow.textContent = isDrawerOpen ? '▼' : '▲';
+            label.textContent = isDrawerOpen ? 'Ocultar Pedido' : 'Ver / Confirmar Pedido';
+        }
 
         function initPizzaFlavorSelectors() {
             const f1 = document.getElementById('flavor-1');
             const f2 = document.getElementById('flavor-2');
 
-            Object.keys(pizzaBasePrices).forEach(name => {
+            Object.keys(pizzaPricing).forEach(name => {
                 const opt1 = document.createElement('option');
                 opt1.value = name;
                 opt1.textContent = name;
@@ -593,10 +674,14 @@
             const size = document.getElementById('half-size').value;
             const crust = document.getElementById('half-crust').value;
 
-            if (crust === 'con') return null;
             if (!f1 || !f2) return undefined;
 
-            return (pizzaBasePrices[f1][size] / 2) + (pizzaBasePrices[f2][size] / 2);
+            const p1Base = pizzaPricing[f1].base[size];
+            const p2Base = pizzaPricing[f2].base[size];
+            const p1Crust = crust === 'con' ? pizzaPricing[f1].crustExtra[size] : 0;
+            const p2Crust = crust === 'con' ? pizzaPricing[f2].crustExtra[size] : 0;
+
+            return ((p1Base + p1Crust) / 2) + ((p2Base + p2Crust) / 2);
         }
 
         function updateHalfPizzaUI() {
@@ -612,16 +697,12 @@
 
             const calculatedPrice = calculateHalfPizzaPrice();
 
-            if (crust === 'con') {
-                priceLabelEl.textContent = 'Borde relleno:';
-                priceEl.textContent = 'Consultar precio con borde';
-                priceEl.className = 'font-medium text-gray-300 text-xs italic';
-            } else if (calculatedPrice === undefined) {
-                priceLabelEl.textContent = 'Precio Sin Borde:';
+            if (calculatedPrice === undefined) {
+                priceLabelEl.textContent = `Precio (${crustLabel}):`;
                 priceEl.textContent = 'Elige 2 sabores';
                 priceEl.className = 'font-bold text-emerald-400 text-sm';
             } else {
-                priceLabelEl.textContent = 'Precio Final:';
+                priceLabelEl.textContent = `Precio (${crustLabel}):`;
                 priceEl.textContent = `${calculatedPrice.toLocaleString()} GS.`;
                 priceEl.className = 'font-extrabold text-emerald-400 text-base';
             }
@@ -651,7 +732,7 @@
 
             const price = calculateHalfPizzaPrice();
             const itemName = `Pizza 2 Sabores: ½ ${f1} + ½ ${f2} (${size} P. ${crustLabel})`;
-            addToCart(itemName, price, crust === 'con' ? 'Consultar precio con borde' : null);
+            addToCart(itemName, price);
         }
 
         function addToCart(name, price, customLabel = null) {
@@ -676,25 +757,31 @@
             const cartContainer = document.getElementById('cart-items');
             const cartCount = document.getElementById('cart-count');
             const cartTotal = document.getElementById('cart-total');
+            const barCount = document.getElementById('bar-count');
+            const barTotal = document.getElementById('bar-total');
 
             let totalCount = cart.reduce((sum, item) => sum + item.qty, 0);
             let totalPrice = cart.reduce((sum, item) => sum + (item.price ? item.price * item.qty : 0), 0);
             let hasConsultItem = cart.some(item => item.price === null);
 
-            cartCount.textContent = totalCount;
-            cartTotal.textContent = hasConsultItem
+            const formattedTotal = hasConsultItem
                 ? `${totalPrice.toLocaleString()} GS. + a consultar`
                 : `${totalPrice.toLocaleString()} GS.`;
 
+            cartCount.textContent = totalCount;
+            cartTotal.textContent = formattedTotal;
+            barCount.textContent = totalCount;
+            barTotal.textContent = formattedTotal;
+
             if (cart.length === 0) {
-                cartContainer.innerHTML = `<p class="text-xs text-gray-500 text-center py-8">Tu carrito está vacío.<br>Selecciona tus platos favoritos.</p>`;
+                cartContainer.innerHTML = `<p class="text-xs text-gray-500 text-center py-6">Tu carrito está vacío.<br>Selecciona tus platos favoritos.</p>`;
                 return;
             }
 
             cartContainer.innerHTML = '';
             cart.forEach((item, index) => {
                 const el = document.createElement('div');
-                el.className = "py-2.5 flex justify-between items-center text-xs";
+                el.className = "py-2 flex justify-between items-center text-xs";
                 const priceLabel = item.price === null
                     ? `<p class="text-gray-400 italic">${item.customLabel || 'Precio a consultar'}</p>`
                     : `<p class="text-emerald-400 font-medium">${(item.price * item.qty).toLocaleString()} GS.</p>`;
