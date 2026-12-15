@@ -28,10 +28,10 @@
 
             <div class="w-full md:w-auto flex flex-col sm:flex-row items-stretch sm:items-center gap-2.5">
                 <button onclick="openOriginalMenusModal()" class="bg-[#141816] hover:bg-emerald-500 hover:text-black text-emerald-400 border border-emerald-500/40 text-xs font-bold px-3.5 py-2.5 rounded-xl transition-all cursor-pointer flex items-center justify-center gap-1.5 shrink-0">
-                    📸 Galería de Platos
+                    📸 Ver Carta Física
                 </button>
                 <div class="w-full sm:w-72 relative">
-                    <input type="text" id="searchInput" placeholder="Buscar comida, pizza, hamburguesa..." oninput="filterMenu()"
+                    <input type="text" id="searchInput" placeholder="Buscar plato, pizza, trago, cerveza..." oninput="filterMenu()"
                         class="w-full bg-[#141816] text-sm text-gray-200 placeholder-gray-500 px-4 py-2.5 rounded-xl border border-emerald-900/60 focus:outline-none focus:border-emerald-500 transition-all shadow-inner">
                     <span class="absolute right-3 top-3 text-emerald-500/60 text-sm">🔍</span>
                 </div>
@@ -42,6 +42,7 @@
     <!-- MAIN CONTAINER -->
     <main class="max-w-7xl mx-auto px-4 py-8 flex-grow w-full">
         
+        <!-- MENU LIST -->
         <div id="menu-container" class="space-y-12">
             
             <!-- 1. LOMITO ÁRABE -->
@@ -53,28 +54,28 @@
                 <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
                     <div class="food-item bg-[#0B0D0C] border border-emerald-900/30 rounded-xl overflow-hidden flex flex-col justify-between">
                         <div>
-                            <img src="img/lomito-arabe-pollo.jpeg" alt="Lomito Árabe de Pollo" onclick="openLightbox(this.src, 'Lomito Árabe de Pollo')" class="w-full h-44 object-cover cursor-pointer hover:opacity-90 transition-opacity border-b border-emerald-900/30">
+                            <img src="img/lomito-arabe.jpeg" alt="Lomito Árabe de Pollo" onclick="openLightbox(this.src, 'Lomito Árabe de Pollo')" class="w-full h-44 object-cover cursor-pointer hover:opacity-90 transition-opacity border-b border-emerald-900/30">
                             <div class="p-4 pb-0"><h4 class="font-bold text-gray-100 text-sm">Lomito Árabe de Pollo</h4><p class="text-xs text-gray-400 mt-1">Repollo, tomate, queso, pollo, salsa de ajo.</p></div>
                         </div>
                         <div class="m-4 mt-4 pt-3 border-t border-emerald-900/20 flex items-center justify-between"><span class="font-bold text-emerald-400 text-sm">26.000 GS.</span><button onclick="addToCart('Lomito Árabe de Pollo', 26000)" class="bg-emerald-500/10 hover:bg-emerald-500 hover:text-black text-emerald-400 border border-emerald-500/30 text-xs font-semibold px-3 py-1.5 rounded-lg transition-all cursor-pointer">+ Agregar</button></div>
                     </div>
                     <div class="food-item bg-[#0B0D0C] border border-emerald-900/30 rounded-xl overflow-hidden flex flex-col justify-between">
                         <div>
-                            <img src="img/lomito-arabe-mixto.jpeg" alt="Lomito Árabe Mixto" onclick="openLightbox(this.src, 'Lomito Árabe Mixto')" class="w-full h-44 object-cover cursor-pointer hover:opacity-90 transition-opacity border-b border-emerald-900/30">
+                            <img src="img/lomito-arabe.jpeg" alt="Lomito Árabe Mixto" onclick="openLightbox(this.src, 'Lomito Árabe Mixto')" class="w-full h-44 object-cover cursor-pointer hover:opacity-90 transition-opacity border-b border-emerald-900/30">
                             <div class="p-4 pb-0"><h4 class="font-bold text-gray-100 text-sm">Lomito Árabe Mixto</h4><p class="text-xs text-gray-400 mt-1">Repollo, tomate, queso, carne, pollo, salsa de ajo.</p></div>
                         </div>
                         <div class="m-4 mt-4 pt-3 border-t border-emerald-900/20 flex items-center justify-between"><span class="font-bold text-emerald-400 text-sm">30.000 GS.</span><button onclick="addToCart('Lomito Árabe Mixto', 30000)" class="bg-emerald-500/10 hover:bg-emerald-500 hover:text-black text-emerald-400 border border-emerald-500/30 text-xs font-semibold px-3 py-1.5 rounded-lg transition-all cursor-pointer">+ Agregar</button></div>
                     </div>
                     <div class="food-item bg-[#0B0D0C] border border-emerald-900/30 rounded-xl overflow-hidden flex flex-col justify-between">
                         <div>
-                            <img src="img/lomito-arabe-carne.jpeg" alt="Lomito Árabe Carne" onclick="openLightbox(this.src, 'Lomito Árabe Carne')" class="w-full h-44 object-cover cursor-pointer hover:opacity-90 transition-opacity border-b border-emerald-900/30">
+                            <img src="img/lomito-arabe.jpeg" alt="Lomito Árabe Carne" onclick="openLightbox(this.src, 'Lomito Árabe Carne')" class="w-full h-44 object-cover cursor-pointer hover:opacity-90 transition-opacity border-b border-emerald-900/30">
                             <div class="p-4 pb-0"><h4 class="font-bold text-gray-100 text-sm">Lomito Árabe Carne</h4><p class="text-xs text-gray-400 mt-1">Repollo, tomate, queso, carne, salsa de ajo.</p></div>
                         </div>
                         <div class="m-4 mt-4 pt-3 border-t border-emerald-900/20 flex items-center justify-between"><span class="font-bold text-emerald-400 text-sm">32.000 GS.</span><button onclick="addToCart('Lomito Árabe Carne', 32000)" class="bg-emerald-500/10 hover:bg-emerald-500 hover:text-black text-emerald-400 border border-emerald-500/30 text-xs font-semibold px-3 py-1.5 rounded-lg transition-all cursor-pointer">+ Agregar</button></div>
                     </div>
                     <div class="food-item bg-[#0B0D0C] border border-emerald-900/30 rounded-xl overflow-hidden flex flex-col justify-between">
                         <div>
-                            <img src="img/lomito-arabe-especial.jpeg" alt="Lomito Árabe Especial" onclick="openLightbox(this.src, 'Lomito Árabe Especial')" class="w-full h-44 object-cover cursor-pointer hover:opacity-90 transition-opacity border-b border-emerald-900/30">
+                            <img src="img/lomito-arabe.jpeg" alt="Lomito Árabe Especial" onclick="openLightbox(this.src, 'Lomito Árabe Especial')" class="w-full h-44 object-cover cursor-pointer hover:opacity-90 transition-opacity border-b border-emerald-900/30">
                             <div class="p-4 pb-0"><h4 class="font-bold text-gray-100 text-sm">Lomito Árabe Especial</h4><p class="text-xs text-gray-400 mt-1">Carne, pollo, huevo, panceta, repollo, tomate, salsa de ajo.</p></div>
                         </div>
                         <div class="m-4 mt-4 pt-3 border-t border-emerald-900/20 flex items-center justify-between"><span class="font-bold text-emerald-400 text-sm">35.000 GS.</span><button onclick="addToCart('Lomito Árabe Especial', 35000)" class="bg-emerald-500/10 hover:bg-emerald-500 hover:text-black text-emerald-400 border border-emerald-500/30 text-xs font-semibold px-3 py-1.5 rounded-lg transition-all cursor-pointer">+ Agregar</button></div>
@@ -122,7 +123,7 @@
                 <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
                     <div class="food-item bg-[#0B0D0C] border border-emerald-900/30 rounded-xl overflow-hidden flex flex-col justify-between">
                         <div>
-                            <img src="img/hamburguesa-clasica.jpeg" alt="Hamburguesa Clásica" onclick="openLightbox(this.src, 'Hamburguesa Clásica')" class="w-full h-44 object-cover cursor-pointer hover:opacity-90 transition-opacity border-b border-emerald-900/30">
+                            <img src="img/hamburguesa-doble.jpeg" alt="Hamburguesa Clásica" onclick="openLightbox(this.src, 'Hamburguesa Clásica')" class="w-full h-44 object-cover cursor-pointer hover:opacity-90 transition-opacity border-b border-emerald-900/30">
                             <div class="p-4 pb-0"><h4 class="font-bold text-gray-100 text-sm">Clásica</h4><p class="text-xs text-gray-400 mt-1">Pan, carne, lechuga, tomate, jamón, queso.</p></div>
                         </div>
                         <div class="m-4 mt-4 pt-3 border-t border-emerald-900/20 flex flex-col gap-1 text-xs">
@@ -152,7 +153,7 @@
                     </div>
                     <div class="food-item bg-[#0B0D0C] border border-emerald-900/30 rounded-xl overflow-hidden flex flex-col justify-between">
                         <div>
-                            <img src="img/hamburguesa-triple.jpeg" alt="Hamburguesa Especial Triple Carne" onclick="openLightbox(this.src, 'Hamburguesa Especial Triple Carne')" class="w-full h-44 object-cover cursor-pointer hover:opacity-90 transition-opacity border-b border-emerald-900/30">
+                            <img src="img/hamburguesa-especial.jpeg" alt="Hamburguesa Especial Triple Carne" onclick="openLightbox(this.src, 'Hamburguesa Especial Triple Carne')" class="w-full h-44 object-cover cursor-pointer hover:opacity-90 transition-opacity border-b border-emerald-900/30">
                             <div class="p-4 pb-0"><h4 class="font-bold text-gray-100 text-sm">Especial Triple Carne</h4><p class="text-xs text-gray-400 mt-1">Pan, triple carne, lechuga, tomate, jamón y queso, cheddar, cebolla, panceta, huevo.</p></div>
                         </div>
                         <div class="m-4 mt-4 pt-3 border-t border-emerald-900/20 flex flex-col gap-1 text-xs">
@@ -162,8 +163,8 @@
                     </div>
                     <div class="food-item bg-[#0B0D0C] border border-emerald-900/30 rounded-xl overflow-hidden flex flex-col justify-between">
                         <div>
-                            <img src="img/hamburguesa-kids.jpeg" alt="Hamburguesa Kids" onclick="openLightbox(this.src, 'Hamburguesa Kids')" class="w-full h-44 object-cover cursor-pointer hover:opacity-90 transition-opacity border-b border-emerald-900/30">
-                            <div class="p-4 pb-0"><h4 class="font-bold text-gray-100 text-sm">Kids</h4><p class="text-xs text-gray-400 mt-1">Pan, carne, queso fundido.</p></div>
+                            <img src="img/hamburguesa-doble.jpeg" alt="Hamburguesa Kids" onclick="openLightbox(this.src, 'Hamburguesa Kids')" class="w-full h-44 object-cover cursor-pointer hover:opacity-90 transition-opacity border-b border-emerald-900/30">
+                            <div class="p-4 pb-0"><h4 class="font-bold text-gray-100 text-sm">Kids</h4><p class="text-xs text-gray-400 mt-1">Pan, carne, queso.</p></div>
                         </div>
                         <div class="m-4 mt-4 pt-3 border-t border-emerald-900/20 flex flex-col gap-1 text-xs">
                             <button onclick="addToCart('Hamburguesa Kids (Sin Combo)', 14000)" class="bg-[#141816] hover:bg-emerald-500 hover:text-black text-gray-300 px-2 py-1.5 rounded-lg border border-emerald-900/50 flex justify-between cursor-pointer"><span>Sin Combo:</span> <strong class="text-emerald-400">14.000 GS.</strong></button>
@@ -182,36 +183,36 @@
                 <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
                     <div class="food-item bg-[#0B0D0C] border border-emerald-900/30 rounded-xl overflow-hidden flex flex-col justify-between">
                         <div>
-                            <img src="img/chivito-tradicional.jpeg" alt="Chivito Tradicional" onclick="openLightbox(this.src, 'Chivito Tradicional')" class="w-full h-40 object-cover cursor-pointer hover:opacity-90 transition-opacity border-b border-emerald-900/30">
+                            <img src="img/sandwiches-lomito.jpeg" alt="Chivito Tradicional" onclick="openLightbox(this.src, 'Chivito Tradicional')" class="w-full h-40 object-cover cursor-pointer hover:opacity-90 transition-opacity border-b border-emerald-900/30">
                             <div class="p-4 pb-0"><h4 class="font-bold text-gray-100 text-sm">Chivito Tradicional</h4><p class="text-xs text-gray-400 mt-1">Pan, carne, lechuga, tomate, jamón, queso, huevo.</p></div>
                         </div>
                         <div class="m-4 mt-4 pt-3 border-t border-emerald-900/20 flex items-center justify-between"><span class="font-bold text-emerald-400 text-sm">50.000 GS.</span><button onclick="addToCart('Chivito Tradicional', 50000)" class="bg-emerald-500/10 hover:bg-emerald-500 hover:text-black text-emerald-400 border border-emerald-500/30 text-xs font-semibold px-3 py-1.5 rounded-lg transition-all cursor-pointer">+ Agregar</button></div>
                     </div>
                     <div class="food-item bg-[#0B0D0C] border border-emerald-900/30 rounded-xl overflow-hidden flex flex-col justify-between">
                         <div>
-                            <img src="img/chivito-casa.jpeg" alt="Chivito de la Casa" onclick="openLightbox(this.src, 'Chivito de la Casa')" class="w-full h-40 object-cover cursor-pointer hover:opacity-90 transition-opacity border-b border-emerald-900/30">
+                            <img src="img/sandwiches-lomito-especial.jpeg" alt="Chivito de la Casa" onclick="openLightbox(this.src, 'Chivito de la Casa')" class="w-full h-40 object-cover cursor-pointer hover:opacity-90 transition-opacity border-b border-emerald-900/30">
                             <div class="p-4 pb-0"><h4 class="font-bold text-gray-100 text-sm">Chivito de la Casa</h4><p class="text-xs text-gray-400 mt-1">Pan, carne, jamón, queso, huevo, panceta, cebolla, lechuga, tomate, cheddar.</p></div>
                         </div>
                         <div class="m-4 mt-4 pt-3 border-t border-emerald-900/20 flex items-center justify-between"><span class="font-bold text-emerald-400 text-sm">70.000 GS.</span><button onclick="addToCart('Chivito de la Casa', 70000)" class="bg-emerald-500/10 hover:bg-emerald-500 hover:text-black text-emerald-400 border border-emerald-500/30 text-xs font-semibold px-3 py-1.5 rounded-lg transition-all cursor-pointer">+ Agregar</button></div>
                     </div>
                     <div class="food-item bg-[#0B0D0C] border border-emerald-900/30 rounded-xl overflow-hidden flex flex-col justify-between">
                         <div>
-                            <img src="img/lomipizza-4.jpeg" alt="Lomipizza (4 Porciones)" onclick="openLightbox(this.src, 'Lomipizza (4 Porciones)')" class="w-full h-40 object-cover cursor-pointer hover:opacity-90 transition-opacity border-b border-emerald-900/30">
-                            <div class="p-4 pb-0"><h4 class="font-bold text-gray-100 text-sm">Lomipizza (4 Porciones)</h4><p class="text-xs text-gray-400 mt-1">Lechuga, tomate, lomito, huevo, jamón, queso, salsa de tomate, muzzarella y aceituna.</p></div>
+                            <img src="img/pizza-jamon.jpeg" alt="Lomipizza (4 Porciones)" onclick="openLightbox(this.src, 'Lomipizza (4 Porciones)')" class="w-full h-40 object-cover cursor-pointer hover:opacity-90 transition-opacity border-b border-emerald-900/30">
+                            <div class="p-4 pb-0"><h4 class="font-bold text-gray-100 text-sm">Lomipizza (4 Porciones)</h4><p class="text-xs text-gray-400 mt-1">Lechuga, tomate, lomito, huevo, jamón, queso, topping, salsa de tomate, orégano, queso muzzarella y aceituna.</p></div>
                         </div>
                         <div class="m-4 mt-4 pt-3 border-t border-emerald-900/20 flex items-center justify-between"><span class="font-bold text-emerald-400 text-sm">80.000 GS.</span><button onclick="addToCart('Lomipizza (4 Porciones)', 80000)" class="bg-emerald-500/10 hover:bg-emerald-500 hover:text-black text-emerald-400 border border-emerald-500/30 text-xs font-semibold px-3 py-1.5 rounded-lg transition-all cursor-pointer">+ Agregar</button></div>
                     </div>
                     <div class="food-item bg-[#0B0D0C] border border-emerald-900/30 rounded-xl overflow-hidden flex flex-col justify-between">
                         <div>
-                            <img src="img/lomipizza-8.jpeg" alt="Lomipizza (8 Porciones)" onclick="openLightbox(this.src, 'Lomipizza (8 Porciones)')" class="w-full h-40 object-cover cursor-pointer hover:opacity-90 transition-opacity border-b border-emerald-900/30">
-                            <div class="p-4 pb-0"><h4 class="font-bold text-gray-100 text-sm">Lomipizza (8 Porciones)</h4><p class="text-xs text-gray-400 mt-1">Lechuga, tomate, lomito, huevo, jamón, queso, salsa de tomate, muzzarella y aceituna.</p></div>
+                            <img src="img/pizza-pepperoni.jpeg" alt="Lomipizza (8 Porciones)" onclick="openLightbox(this.src, 'Lomipizza (8 Porciones)')" class="w-full h-40 object-cover cursor-pointer hover:opacity-90 transition-opacity border-b border-emerald-900/30">
+                            <div class="p-4 pb-0"><h4 class="font-bold text-gray-100 text-sm">Lomipizza (8 Porciones)</h4><p class="text-xs text-gray-400 mt-1">Lechuga, tomate, lomito, huevo, jamón, queso, topping, salsa de tomate, orégano, queso muzzarella y aceituna.</p></div>
                         </div>
                         <div class="m-4 mt-4 pt-3 border-t border-emerald-900/20 flex items-center justify-between"><span class="font-bold text-emerald-400 text-sm">120.000 GS.</span><button onclick="addToCart('Lomipizza (8 Porciones)', 120000)" class="bg-emerald-500/10 hover:bg-emerald-500 hover:text-black text-emerald-400 border border-emerald-500/30 text-xs font-semibold px-3 py-1.5 rounded-lg transition-all cursor-pointer">+ Agregar</button></div>
                     </div>
                 </div>
             </div>
 
-            <!-- 5. PIZZAS -->
+            <!-- 5. PIZZAS TRADICIONALES + 2 SABORES -->
             <div class="menu-section bg-[#141816]/60 border border-emerald-900/40 rounded-2xl p-6 shadow-xl">
                 <div class="mb-6 pb-3 border-b border-emerald-900/40">
                     <h2 class="text-xl font-bold text-white tracking-wide flex items-center gap-2"><span class="w-2.5 h-2.5 rounded-full bg-emerald-500"></span> Pizzas</h2>
@@ -277,7 +278,7 @@
                     <div class="food-item bg-[#0B0D0C] border border-emerald-900/30 rounded-xl p-4">
                         <div class="flex flex-col sm:flex-row sm:items-center gap-4">
                             <img src="img/pizza-muzzarella.jpeg" alt="Pizza Muzzarella" onclick="openLightbox(this.src, 'Pizza Muzzarella')" class="w-full sm:w-28 h-24 object-cover rounded-lg cursor-pointer hover:opacity-90 transition-opacity border border-emerald-900/30 shrink-0">
-                            <div class="flex-1"><h4 class="font-bold text-gray-100 text-sm">Muzzarella</h4><p class="text-xs text-gray-400 mt-1">Queso muzzarella, orégano, aceituna verde, salsa de tomate.</p></div>
+                            <div class="flex-1"><h4 class="font-bold text-gray-100 text-sm">Muzzarella</h4><p class="text-xs text-gray-400 mt-1">Queso muzzarella, orégano, aceituna, salsa de tomate.</p></div>
                         </div>
                         <div class="grid grid-cols-2 sm:grid-cols-4 gap-2 mt-3 pt-3 border-t border-emerald-900/20 text-xs">
                             <button onclick="addToCart('Pizza Muzzarella (8 P. Sin Borde)', 45000)" class="bg-[#141816] hover:bg-emerald-500 hover:text-black text-gray-300 p-2 rounded-lg border border-emerald-900/40 text-center cursor-pointer"><span class="block text-[10px] text-gray-400">8 P. Sin Borde</span><strong class="text-emerald-400">45.000 GS.</strong></button>
@@ -288,8 +289,20 @@
                     </div>
                     <div class="food-item bg-[#0B0D0C] border border-emerald-900/30 rounded-xl p-4">
                         <div class="flex flex-col sm:flex-row sm:items-center gap-4">
+                            <img src="img/pizza-pepperoni.jpeg" alt="Pizza Pepperoni" onclick="openLightbox(this.src, 'Pizza Pepperoni')" class="w-full sm:w-28 h-24 object-cover rounded-lg cursor-pointer hover:opacity-90 transition-opacity border border-emerald-900/30 shrink-0">
+                            <div class="flex-1"><h4 class="font-bold text-gray-100 text-sm">Pepperoni</h4><p class="text-xs text-gray-400 mt-1">Queso muzzarella, pepperoni, orégano, aceituna, salsa de tomate.</p></div>
+                        </div>
+                        <div class="grid grid-cols-2 sm:grid-cols-4 gap-2 mt-3 pt-3 border-t border-emerald-900/20 text-xs">
+                            <button onclick="addToCart('Pizza Pepperoni (8 P. Sin Borde)', 55000)" class="bg-[#141816] hover:bg-emerald-500 hover:text-black text-gray-300 p-2 rounded-lg border border-emerald-900/40 text-center cursor-pointer"><span class="block text-[10px] text-gray-400">8 P. Sin Borde</span><strong class="text-emerald-400">55.000 GS.</strong></button>
+                            <button onclick="addToCart('Pizza Pepperoni (8 P. Con Borde)', 65000)" class="bg-[#141816] hover:bg-emerald-500 hover:text-black text-gray-300 p-2 rounded-lg border border-emerald-900/40 text-center cursor-pointer"><span class="block text-[10px] text-gray-400">8 P. Con Borde</span><strong class="text-emerald-400">65.000 GS.</strong></button>
+                            <button onclick="addToCart('Pizza Pepperoni (12 P. Sin Borde)', 75000)" class="bg-[#141816] hover:bg-emerald-500 hover:text-black text-gray-300 p-2 rounded-lg border border-emerald-900/40 text-center cursor-pointer"><span class="block text-[10px] text-gray-400">12 P. Sin Borde</span><strong class="text-emerald-400">75.000 GS.</strong></button>
+                            <button onclick="addToCart('Pizza Pepperoni (12 P. Con Borde)', 85000)" class="bg-[#141816] hover:bg-emerald-500 hover:text-black text-gray-300 p-2 rounded-lg border border-emerald-900/40 text-center cursor-pointer"><span class="block text-[10px] text-gray-400">12 P. Con Borde</span><strong class="text-emerald-400">85.000 GS.</strong></button>
+                        </div>
+                    </div>
+                    <div class="food-item bg-[#0B0D0C] border border-emerald-900/30 rounded-xl p-4">
+                        <div class="flex flex-col sm:flex-row sm:items-center gap-4">
                             <img src="img/pizza-choclo.jpeg" alt="Pizza Choclo" onclick="openLightbox(this.src, 'Pizza Choclo')" class="w-full sm:w-28 h-24 object-cover rounded-lg cursor-pointer hover:opacity-90 transition-opacity border border-emerald-900/30 shrink-0">
-                            <div class="flex-1"><h4 class="font-bold text-gray-100 text-sm">Choclo</h4><p class="text-xs text-gray-400 mt-1">Queso muzzarella, abundante choclo tierno, orégano, aceituna, salsa de tomate.</p></div>
+                            <div class="flex-1"><h4 class="font-bold text-gray-100 text-sm">Choclo</h4><p class="text-xs text-gray-400 mt-1">Queso muzzarella, choclo, orégano, aceituna, salsa de tomate.</p></div>
                         </div>
                         <div class="grid grid-cols-2 sm:grid-cols-4 gap-2 mt-3 pt-3 border-t border-emerald-900/20 text-xs">
                             <button onclick="addToCart('Pizza Choclo (8 P. Sin Borde)', 50000)" class="bg-[#141816] hover:bg-emerald-500 hover:text-black text-gray-300 p-2 rounded-lg border border-emerald-900/40 text-center cursor-pointer"><span class="block text-[10px] text-gray-400">8 P. Sin Borde</span><strong class="text-emerald-400">50.000 GS.</strong></button>
@@ -300,8 +313,44 @@
                     </div>
                     <div class="food-item bg-[#0B0D0C] border border-emerald-900/30 rounded-xl p-4">
                         <div class="flex flex-col sm:flex-row sm:items-center gap-4">
+                            <img src="img/pizza-pepperoni.jpeg" alt="Pizza Mexicana" onclick="openLightbox(this.src, 'Pizza Mexicana')" class="w-full sm:w-28 h-24 object-cover rounded-lg cursor-pointer hover:opacity-90 transition-opacity border border-emerald-900/30 shrink-0">
+                            <div class="flex-1"><h4 class="font-bold text-gray-100 text-sm">Mexicana</h4><p class="text-xs text-gray-400 mt-1">Muzzarella, tomate fresco, panceta, morrón, ají picante, pimiento negro, ajo, orégano, aceituna, salsa de tomate.</p></div>
+                        </div>
+                        <div class="grid grid-cols-2 sm:grid-cols-4 gap-2 mt-3 pt-3 border-t border-emerald-900/20 text-xs">
+                            <button onclick="addToCart('Pizza Mexicana (8 P. Sin Borde)', 65000)" class="bg-[#141816] hover:bg-emerald-500 hover:text-black text-gray-300 p-2 rounded-lg border border-emerald-900/40 text-center cursor-pointer"><span class="block text-[10px] text-gray-400">8 P. Sin Borde</span><strong class="text-emerald-400">65.000 GS.</strong></button>
+                            <button onclick="addToCart('Pizza Mexicana (8 P. Con Borde)', 70000)" class="bg-[#141816] hover:bg-emerald-500 hover:text-black text-gray-300 p-2 rounded-lg border border-emerald-900/40 text-center cursor-pointer"><span class="block text-[10px] text-gray-400">8 P. Con Borde</span><strong class="text-emerald-400">70.000 GS.</strong></button>
+                            <button onclick="addToCart('Pizza Mexicana (12 P. Sin Borde)', 80000)" class="bg-[#141816] hover:bg-emerald-500 hover:text-black text-gray-300 p-2 rounded-lg border border-emerald-900/40 text-center cursor-pointer"><span class="block text-[10px] text-gray-400">12 P. Sin Borde</span><strong class="text-emerald-400">80.000 GS.</strong></button>
+                            <button onclick="addToCart('Pizza Mexicana (12 P. Con Borde)', 90000)" class="bg-[#141816] hover:bg-emerald-500 hover:text-black text-gray-300 p-2 rounded-lg border border-emerald-900/40 text-center cursor-pointer"><span class="block text-[10px] text-gray-400">12 P. Con Borde</span><strong class="text-emerald-400">90.000 GS.</strong></button>
+                        </div>
+                    </div>
+                    <div class="food-item bg-[#0B0D0C] border border-emerald-900/30 rounded-xl p-4">
+                        <div class="flex flex-col sm:flex-row sm:items-center gap-4">
+                            <img src="img/pizza-jamon.jpeg" alt="Pizza Jamón y Queso" onclick="openLightbox(this.src, 'Pizza Jamón y Queso')" class="w-full sm:w-28 h-24 object-cover rounded-lg cursor-pointer hover:opacity-90 transition-opacity border border-emerald-900/30 shrink-0">
+                            <div class="flex-1"><h4 class="font-bold text-gray-100 text-sm">Jamón y Queso</h4><p class="text-xs text-gray-400 mt-1">Queso muzzarella, jamón, orégano, aceituna, salsa de tomate.</p></div>
+                        </div>
+                        <div class="grid grid-cols-2 sm:grid-cols-4 gap-2 mt-3 pt-3 border-t border-emerald-900/20 text-xs">
+                            <button onclick="addToCart('Pizza Jamón y Queso (8 P. Sin Borde)', 50000)" class="bg-[#141816] hover:bg-emerald-500 hover:text-black text-gray-300 p-2 rounded-lg border border-emerald-900/40 text-center cursor-pointer"><span class="block text-[10px] text-gray-400">8 P. Sin Borde</span><strong class="text-emerald-400">50.000 GS.</strong></button>
+                            <button onclick="addToCart('Pizza Jamón y Queso (8 P. Con Borde)', 65000)" class="bg-[#141816] hover:bg-emerald-500 hover:text-black text-gray-300 p-2 rounded-lg border border-emerald-900/40 text-center cursor-pointer"><span class="block text-[10px] text-gray-400">8 P. Con Borde</span><strong class="text-emerald-400">65.000 GS.</strong></button>
+                            <button onclick="addToCart('Pizza Jamón y Queso (12 P. Sin Borde)', 70000)" class="bg-[#141816] hover:bg-emerald-500 hover:text-black text-gray-300 p-2 rounded-lg border border-emerald-900/40 text-center cursor-pointer"><span class="block text-[10px] text-gray-400">12 P. Sin Borde</span><strong class="text-emerald-400">70.000 GS.</strong></button>
+                            <button onclick="addToCart('Pizza Jamón y Queso (12 P. Con Borde)', 80000)" class="bg-[#141816] hover:bg-emerald-500 hover:text-black text-gray-300 p-2 rounded-lg border border-emerald-900/40 text-center cursor-pointer"><span class="block text-[10px] text-gray-400">12 P. Con Borde</span><strong class="text-emerald-400">80.000 GS.</strong></button>
+                        </div>
+                    </div>
+                    <div class="food-item bg-[#0B0D0C] border border-emerald-900/30 rounded-xl p-4">
+                        <div class="flex flex-col sm:flex-row sm:items-center gap-4">
+                            <img src="img/pizza-cuatro-quesos.jpeg" alt="Pizza Catupollo" onclick="openLightbox(this.src, 'Pizza Catupollo')" class="w-full sm:w-28 h-24 object-cover rounded-lg cursor-pointer hover:opacity-90 transition-opacity border border-emerald-900/30 shrink-0">
+                            <div class="flex-1"><h4 class="font-bold text-gray-100 text-sm">Catupollo</h4><p class="text-xs text-gray-400 mt-1">Queso muzzarella, pollo desmenuzado, catupiry, orégano, aceituna, salsa de tomate.</p></div>
+                        </div>
+                        <div class="grid grid-cols-2 sm:grid-cols-4 gap-2 mt-3 pt-3 border-t border-emerald-900/20 text-xs">
+                            <button onclick="addToCart('Pizza Catupollo (8 P. Sin Borde)', 65000)" class="bg-[#141816] hover:bg-emerald-500 hover:text-black text-gray-300 p-2 rounded-lg border border-emerald-900/40 text-center cursor-pointer"><span class="block text-[10px] text-gray-400">8 P. Sin Borde</span><strong class="text-emerald-400">65.000 GS.</strong></button>
+                            <button onclick="addToCart('Pizza Catupollo (8 P. Con Borde)', 70000)" class="bg-[#141816] hover:bg-emerald-500 hover:text-black text-gray-300 p-2 rounded-lg border border-emerald-900/40 text-center cursor-pointer"><span class="block text-[10px] text-gray-400">8 P. Con Borde</span><strong class="text-emerald-400">70.000 GS.</strong></button>
+                            <button onclick="addToCart('Pizza Catupollo (12 P. Sin Borde)', 75000)" class="bg-[#141816] hover:bg-emerald-500 hover:text-black text-gray-300 p-2 rounded-lg border border-emerald-900/40 text-center cursor-pointer"><span class="block text-[10px] text-gray-400">12 P. Sin Borde</span><strong class="text-emerald-400">75.000 GS.</strong></button>
+                            <button onclick="addToCart('Pizza Catupollo (12 P. Con Borde)', 85000)" class="bg-[#141816] hover:bg-emerald-500 hover:text-black text-gray-300 p-2 rounded-lg border border-emerald-900/40 text-center cursor-pointer"><span class="block text-[10px] text-gray-400">12 P. Con Borde</span><strong class="text-emerald-400">85.000 GS.</strong></button>
+                        </div>
+                    </div>
+                    <div class="food-item bg-[#0B0D0C] border border-emerald-900/30 rounded-xl p-4">
+                        <div class="flex flex-col sm:flex-row sm:items-center gap-4">
                             <img src="img/pizza-napolitana.jpeg" alt="Pizza Napolitana" onclick="openLightbox(this.src, 'Pizza Napolitana')" class="w-full sm:w-28 h-24 object-cover rounded-lg cursor-pointer hover:opacity-90 transition-opacity border border-emerald-900/30 shrink-0">
-                            <div class="flex-1"><h4 class="font-bold text-gray-100 text-sm">Napolitana</h4><p class="text-xs text-gray-400 mt-1">Queso muzzarella, tomates cherry frescos, hojas de albahaca, orégano, aceituna, salsa de tomate.</p></div>
+                            <div class="flex-1"><h4 class="font-bold text-gray-100 text-sm">Napolitana</h4><p class="text-xs text-gray-400 mt-1">Queso muzzarella, tomate cherry, hoja de albahaca, orégano, aceituna, salsa de tomate.</p></div>
                         </div>
                         <div class="grid grid-cols-2 sm:grid-cols-4 gap-2 mt-3 pt-3 border-t border-emerald-900/20 text-xs">
                             <button onclick="addToCart('Pizza Napolitana (8 P. Sin Borde)', 55000)" class="bg-[#141816] hover:bg-emerald-500 hover:text-black text-gray-300 p-2 rounded-lg border border-emerald-900/40 text-center cursor-pointer"><span class="block text-[10px] text-gray-400">8 P. Sin Borde</span><strong class="text-emerald-400">55.000 GS.</strong></button>
@@ -312,8 +361,92 @@
                     </div>
                     <div class="food-item bg-[#0B0D0C] border border-emerald-900/30 rounded-xl p-4">
                         <div class="flex flex-col sm:flex-row sm:items-center gap-4">
+                            <img src="img/pizza-cuatro-quesos.jpeg" alt="Pizza Catupiri" onclick="openLightbox(this.src, 'Pizza Catupiri')" class="w-full sm:w-28 h-24 object-cover rounded-lg cursor-pointer hover:opacity-90 transition-opacity border border-emerald-900/30 shrink-0">
+                            <div class="flex-1"><h4 class="font-bold text-gray-100 text-sm">Catupiri</h4><p class="text-xs text-gray-400 mt-1">Queso muzzarella, catupiri, orégano, aceituna, salsa de tomate.</p></div>
+                        </div>
+                        <div class="grid grid-cols-2 sm:grid-cols-4 gap-2 mt-3 pt-3 border-t border-emerald-900/20 text-xs">
+                            <button onclick="addToCart('Pizza Catupiri (8 P. Sin Borde)', 60000)" class="bg-[#141816] hover:bg-emerald-500 hover:text-black text-gray-300 p-2 rounded-lg border border-emerald-900/40 text-center cursor-pointer"><span class="block text-[10px] text-gray-400">8 P. Sin Borde</span><strong class="text-emerald-400">60.000 GS.</strong></button>
+                            <button onclick="addToCart('Pizza Catupiri (8 P. Con Borde)', 65000)" class="bg-[#141816] hover:bg-emerald-500 hover:text-black text-gray-300 p-2 rounded-lg border border-emerald-900/40 text-center cursor-pointer"><span class="block text-[10px] text-gray-400">8 P. Con Borde</span><strong class="text-emerald-400">65.000 GS.</strong></button>
+                            <button onclick="addToCart('Pizza Catupiri (12 P. Sin Borde)', 75000)" class="bg-[#141816] hover:bg-emerald-500 hover:text-black text-gray-300 p-2 rounded-lg border border-emerald-900/40 text-center cursor-pointer"><span class="block text-[10px] text-gray-400">12 P. Sin Borde</span><strong class="text-emerald-400">75.000 GS.</strong></button>
+                            <button onclick="addToCart('Pizza Catupiri (12 P. Con Borde)', 85000)" class="bg-[#141816] hover:bg-emerald-500 hover:text-black text-gray-300 p-2 rounded-lg border border-emerald-900/40 text-center cursor-pointer"><span class="block text-[10px] text-gray-400">12 P. Con Borde</span><strong class="text-emerald-400">85.000 GS.</strong></button>
+                        </div>
+                    </div>
+                    <div class="food-item bg-[#0B0D0C] border border-emerald-900/30 rounded-xl p-4">
+                        <div class="flex flex-col sm:flex-row sm:items-center gap-4">
+                            <img src="img/pizza-pepperoni.jpeg" alt="Pizza Panceta y Cheddar" onclick="openLightbox(this.src, 'Pizza Panceta y Cheddar')" class="w-full sm:w-28 h-24 object-cover rounded-lg cursor-pointer hover:opacity-90 transition-opacity border border-emerald-900/30 shrink-0">
+                            <div class="flex-1"><h4 class="font-bold text-gray-100 text-sm">Panceta y Cheddar</h4><p class="text-xs text-gray-400 mt-1">Queso muzzarella, cheddar, orégano, aceituna, salsa de tomate.</p></div>
+                        </div>
+                        <div class="grid grid-cols-2 sm:grid-cols-4 gap-2 mt-3 pt-3 border-t border-emerald-900/20 text-xs">
+                            <button onclick="addToCart('Pizza Panceta y Cheddar (8 P. Sin Borde)', 65000)" class="bg-[#141816] hover:bg-emerald-500 hover:text-black text-gray-300 p-2 rounded-lg border border-emerald-900/40 text-center cursor-pointer"><span class="block text-[10px] text-gray-400">8 P. Sin Borde</span><strong class="text-emerald-400">65.000 GS.</strong></button>
+                            <button onclick="addToCart('Pizza Panceta y Cheddar (8 P. Con Borde)', 70000)" class="bg-[#141816] hover:bg-emerald-500 hover:text-black text-gray-300 p-2 rounded-lg border border-emerald-900/40 text-center cursor-pointer"><span class="block text-[10px] text-gray-400">8 P. Con Borde</span><strong class="text-emerald-400">70.000 GS.</strong></button>
+                            <button onclick="addToCart('Pizza Panceta y Cheddar (12 P. Sin Borde)', 80000)" class="bg-[#141816] hover:bg-emerald-500 hover:text-black text-gray-300 p-2 rounded-lg border border-emerald-900/40 text-center cursor-pointer"><span class="block text-[10px] text-gray-400">12 P. Sin Borde</span><strong class="text-emerald-400">80.000 GS.</strong></button>
+                            <button onclick="addToCart('Pizza Panceta y Cheddar (12 P. Con Borde)', 90000)" class="bg-[#141816] hover:bg-emerald-500 hover:text-black text-gray-300 p-2 rounded-lg border border-emerald-900/40 text-center cursor-pointer"><span class="block text-[10px] text-gray-400">12 P. Con Borde</span><strong class="text-emerald-400">90.000 GS.</strong></button>
+                        </div>
+                    </div>
+                    <div class="food-item bg-[#0B0D0C] border border-emerald-900/30 rounded-xl p-4">
+                        <div class="flex flex-col sm:flex-row sm:items-center gap-4">
+                            <img src="img/pizza-choclo.jpeg" alt="Pizza Palmitos" onclick="openLightbox(this.src, 'Pizza Palmitos')" class="w-full sm:w-28 h-24 object-cover rounded-lg cursor-pointer hover:opacity-90 transition-opacity border border-emerald-900/30 shrink-0">
+                            <div class="flex-1"><h4 class="font-bold text-gray-100 text-sm">Palmitos</h4><p class="text-xs text-gray-400 mt-1">Salsa de tomate, muzzarella, palmitos, aceitunas negras, verdeo.</p></div>
+                        </div>
+                        <div class="grid grid-cols-2 sm:grid-cols-4 gap-2 mt-3 pt-3 border-t border-emerald-900/20 text-xs">
+                            <button onclick="addToCart('Pizza Palmitos (8 P. Sin Borde)', 60000)" class="bg-[#141816] hover:bg-emerald-500 hover:text-black text-gray-300 p-2 rounded-lg border border-emerald-900/40 text-center cursor-pointer"><span class="block text-[10px] text-gray-400">8 P. Sin Borde</span><strong class="text-emerald-400">60.000 GS.</strong></button>
+                            <button onclick="addToCart('Pizza Palmitos (8 P. Con Borde)', 65000)" class="bg-[#141816] hover:bg-emerald-500 hover:text-black text-gray-300 p-2 rounded-lg border border-emerald-900/40 text-center cursor-pointer"><span class="block text-[10px] text-gray-400">8 P. Con Borde</span><strong class="text-emerald-400">65.000 GS.</strong></button>
+                            <button onclick="addToCart('Pizza Palmitos (12 P. Sin Borde)', 75000)" class="bg-[#141816] hover:bg-emerald-500 hover:text-black text-gray-300 p-2 rounded-lg border border-emerald-900/40 text-center cursor-pointer"><span class="block text-[10px] text-gray-400">12 P. Sin Borde</span><strong class="text-emerald-400">75.000 GS.</strong></button>
+                            <button onclick="addToCart('Pizza Palmitos (12 P. Con Borde)', 85000)" class="bg-[#141816] hover:bg-emerald-500 hover:text-black text-gray-300 p-2 rounded-lg border border-emerald-900/40 text-center cursor-pointer"><span class="block text-[10px] text-gray-400">12 P. Con Borde</span><strong class="text-emerald-400">85.000 GS.</strong></button>
+                        </div>
+                    </div>
+                    <div class="food-item bg-[#0B0D0C] border border-emerald-900/30 rounded-xl p-4">
+                        <div class="flex flex-col sm:flex-row sm:items-center gap-4">
+                            <img src="img/pizza-pepperoni.jpeg" alt="Pizza Katucarne" onclick="openLightbox(this.src, 'Pizza Katucarne')" class="w-full sm:w-28 h-24 object-cover rounded-lg cursor-pointer hover:opacity-90 transition-opacity border border-emerald-900/30 shrink-0">
+                            <div class="flex-1"><h4 class="font-bold text-gray-100 text-sm">Katucarne</h4><p class="text-xs text-gray-400 mt-1">Salsa de tomate, muzzarella, carne sazonada, catupiry y verdeo.</p></div>
+                        </div>
+                        <div class="grid grid-cols-2 sm:grid-cols-4 gap-2 mt-3 pt-3 border-t border-emerald-900/20 text-xs">
+                            <button onclick="addToCart('Pizza Katucarne (8 P. Sin Borde)', 65000)" class="bg-[#141816] hover:bg-emerald-500 hover:text-black text-gray-300 p-2 rounded-lg border border-emerald-900/40 text-center cursor-pointer"><span class="block text-[10px] text-gray-400">8 P. Sin Borde</span><strong class="text-emerald-400">65.000 GS.</strong></button>
+                            <button onclick="addToCart('Pizza Katucarne (8 P. Con Borde)', 70000)" class="bg-[#141816] hover:bg-emerald-500 hover:text-black text-gray-300 p-2 rounded-lg border border-emerald-900/40 text-center cursor-pointer"><span class="block text-[10px] text-gray-400">8 P. Con Borde</span><strong class="text-emerald-400">70.000 GS.</strong></button>
+                            <button onclick="addToCart('Pizza Katucarne (12 P. Sin Borde)', 75000)" class="bg-[#141816] hover:bg-emerald-500 hover:text-black text-gray-300 p-2 rounded-lg border border-emerald-900/40 text-center cursor-pointer"><span class="block text-[10px] text-gray-400">12 P. Sin Borde</span><strong class="text-emerald-400">75.000 GS.</strong></button>
+                            <button onclick="addToCart('Pizza Katucarne (12 P. Con Borde)', 90000)" class="bg-[#141816] hover:bg-emerald-500 hover:text-black text-gray-300 p-2 rounded-lg border border-emerald-900/40 text-center cursor-pointer"><span class="block text-[10px] text-gray-400">12 P. Con Borde</span><strong class="text-emerald-400">90.000 GS.</strong></button>
+                        </div>
+                    </div>
+                    <div class="food-item bg-[#0B0D0C] border border-emerald-900/30 rounded-xl p-4">
+                        <div class="flex flex-col sm:flex-row sm:items-center gap-4">
+                            <img src="img/pizza-pepperoni.jpeg" alt="Pizza Carnívora" onclick="openLightbox(this.src, 'Pizza Carnívora')" class="w-full sm:w-28 h-24 object-cover rounded-lg cursor-pointer hover:opacity-90 transition-opacity border border-emerald-900/30 shrink-0">
+                            <div class="flex-1"><h4 class="font-bold text-gray-100 text-sm">Carnívora</h4><p class="text-xs text-gray-400 mt-1">Salsa de tomate, muzzarella, carne, panceta, raddnante y cebolla caramelizada.</p></div>
+                        </div>
+                        <div class="grid grid-cols-2 sm:grid-cols-4 gap-2 mt-3 pt-3 border-t border-emerald-900/20 text-xs">
+                            <button onclick="addToCart('Pizza Carnívora (8 P. Sin Borde)', 65000)" class="bg-[#141816] hover:bg-emerald-500 hover:text-black text-gray-300 p-2 rounded-lg border border-emerald-900/40 text-center cursor-pointer"><span class="block text-[10px] text-gray-400">8 P. Sin Borde</span><strong class="text-emerald-400">65.000 GS.</strong></button>
+                            <button onclick="addToCart('Pizza Carnívora (8 P. Con Borde)', 70000)" class="bg-[#141816] hover:bg-emerald-500 hover:text-black text-gray-300 p-2 rounded-lg border border-emerald-900/40 text-center cursor-pointer"><span class="block text-[10px] text-gray-400">8 P. Con Borde</span><strong class="text-emerald-400">70.000 GS.</strong></button>
+                            <button onclick="addToCart('Pizza Carnívora (12 P. Sin Borde)', 80000)" class="bg-[#141816] hover:bg-emerald-500 hover:text-black text-gray-300 p-2 rounded-lg border border-emerald-900/40 text-center cursor-pointer"><span class="block text-[10px] text-gray-400">12 P. Sin Borde</span><strong class="text-emerald-400">80.000 GS.</strong></button>
+                            <button onclick="addToCart('Pizza Carnívora (12 P. Con Borde)', 90000)" class="bg-[#141816] hover:bg-emerald-500 hover:text-black text-gray-300 p-2 rounded-lg border border-emerald-900/40 text-center cursor-pointer"><span class="block text-[10px] text-gray-400">12 P. Con Borde</span><strong class="text-emerald-400">90.000 GS.</strong></button>
+                        </div>
+                    </div>
+                    <div class="food-item bg-[#0B0D0C] border border-emerald-900/30 rounded-xl p-4">
+                        <div class="flex flex-col sm:flex-row sm:items-center gap-4">
+                            <img src="img/pizza-napolitana.jpeg" alt="Pizza Vegetariana" onclick="openLightbox(this.src, 'Pizza Vegetariana')" class="w-full sm:w-28 h-24 object-cover rounded-lg cursor-pointer hover:opacity-90 transition-opacity border border-emerald-900/30 shrink-0">
+                            <div class="flex-1"><h4 class="font-bold text-gray-100 text-sm">Vegetariana</h4><p class="text-xs text-gray-400 mt-1">Salsa de tomate, muzzarella, zucchini, champignones, morrón, tomates, aceitunas negras y choclo.</p></div>
+                        </div>
+                        <div class="grid grid-cols-2 sm:grid-cols-4 gap-2 mt-3 pt-3 border-t border-emerald-900/20 text-xs">
+                            <button onclick="addToCart('Pizza Vegetariana (8 P. Sin Borde)', 60000)" class="bg-[#141816] hover:bg-emerald-500 hover:text-black text-gray-300 p-2 rounded-lg border border-emerald-900/40 text-center cursor-pointer"><span class="block text-[10px] text-gray-400">8 P. Sin Borde</span><strong class="text-emerald-400">60.000 GS.</strong></button>
+                            <button onclick="addToCart('Pizza Vegetariana (8 P. Con Borde)', 65000)" class="bg-[#141816] hover:bg-emerald-500 hover:text-black text-gray-300 p-2 rounded-lg border border-emerald-900/40 text-center cursor-pointer"><span class="block text-[10px] text-gray-400">8 P. Con Borde</span><strong class="text-emerald-400">65.000 GS.</strong></button>
+                            <button onclick="addToCart('Pizza Vegetariana (12 P. Sin Borde)', 75000)" class="bg-[#141816] hover:bg-emerald-500 hover:text-black text-gray-300 p-2 rounded-lg border border-emerald-900/40 text-center cursor-pointer"><span class="block text-[10px] text-gray-400">12 P. Sin Borde</span><strong class="text-emerald-400">75.000 GS.</strong></button>
+                            <button onclick="addToCart('Pizza Vegetariana (12 P. Con Borde)', 85000)" class="bg-[#141816] hover:bg-emerald-500 hover:text-black text-gray-300 p-2 rounded-lg border border-emerald-900/40 text-center cursor-pointer"><span class="block text-[10px] text-gray-400">12 P. Con Borde</span><strong class="text-emerald-400">85.000 GS.</strong></button>
+                        </div>
+                    </div>
+                    <div class="food-item bg-[#0B0D0C] border border-emerald-900/30 rounded-xl p-4">
+                        <div class="flex flex-col sm:flex-row sm:items-center gap-4">
+                            <img src="img/pizza-cuatro-quesos.jpeg" alt="Pizza Champignones a la Crema" onclick="openLightbox(this.src, 'Pizza Champignones a la Crema')" class="w-full sm:w-28 h-24 object-cover rounded-lg cursor-pointer hover:opacity-90 transition-opacity border border-emerald-900/30 shrink-0">
+                            <div class="flex-1"><h4 class="font-bold text-gray-100 text-sm">Champignones a la Crema</h4><p class="text-xs text-gray-400 mt-1">Salsa de tomate, muzzarella, champignones a la crema y parmesano.</p></div>
+                        </div>
+                        <div class="grid grid-cols-2 sm:grid-cols-4 gap-2 mt-3 pt-3 border-t border-emerald-900/20 text-xs">
+                            <button onclick="addToCart('Pizza Champignones (8 P. Sin Borde)', 60000)" class="bg-[#141816] hover:bg-emerald-500 hover:text-black text-gray-300 p-2 rounded-lg border border-emerald-900/40 text-center cursor-pointer"><span class="block text-[10px] text-gray-400">8 P. Sin Borde</span><strong class="text-emerald-400">60.000 GS.</strong></button>
+                            <button onclick="addToCart('Pizza Champignones (8 P. Con Borde)', 65000)" class="bg-[#141816] hover:bg-emerald-500 hover:text-black text-gray-300 p-2 rounded-lg border border-emerald-900/40 text-center cursor-pointer"><span class="block text-[10px] text-gray-400">8 P. Con Borde</span><strong class="text-emerald-400">65.000 GS.</strong></button>
+                            <button onclick="addToCart('Pizza Champignones (12 P. Sin Borde)', 75000)" class="bg-[#141816] hover:bg-emerald-500 hover:text-black text-gray-300 p-2 rounded-lg border border-emerald-900/40 text-center cursor-pointer"><span class="block text-[10px] text-gray-400">12 P. Sin Borde</span><strong class="text-emerald-400">75.000 GS.</strong></button>
+                            <button onclick="addToCart('Pizza Champignones (12 P. Con Borde)', 85000)" class="bg-[#141816] hover:bg-emerald-500 hover:text-black text-gray-300 p-2 rounded-lg border border-emerald-900/40 text-center cursor-pointer"><span class="block text-[10px] text-gray-400">12 P. Con Borde</span><strong class="text-emerald-400">85.000 GS.</strong></button>
+                        </div>
+                    </div>
+                    <div class="food-item bg-[#0B0D0C] border border-emerald-900/30 rounded-xl p-4">
+                        <div class="flex flex-col sm:flex-row sm:items-center gap-4">
                             <img src="img/pizza-cuatro-quesos.jpeg" alt="Pizza Cuatro Quesos" onclick="openLightbox(this.src, 'Pizza Cuatro Quesos')" class="w-full sm:w-28 h-24 object-cover rounded-lg cursor-pointer hover:opacity-90 transition-opacity border border-emerald-900/30 shrink-0">
-                            <div class="flex-1"><h4 class="font-bold text-gray-100 text-sm">Cuatro Quesos</h4><p class="text-xs text-gray-400 mt-1">Muzzarella, catupiry cremoso, provolone, parmesano, orégano y aceitunas.</p></div>
+                            <div class="flex-1"><h4 class="font-bold text-gray-100 text-sm">Cuatro Quesos</h4><p class="text-xs text-gray-400 mt-1">Opción 1: Muzzarella, catupiry, provolone y parmesano. Opción 2: Muzzarella, provolone y queso azul.</p></div>
                         </div>
                         <div class="grid grid-cols-2 sm:grid-cols-4 gap-2 mt-3 pt-3 border-t border-emerald-900/20 text-xs">
                             <button onclick="addToCart('Pizza Cuatro Quesos (8 P. Sin Borde)', 60000)" class="bg-[#141816] hover:bg-emerald-500 hover:text-black text-gray-300 p-2 rounded-lg border border-emerald-900/40 text-center cursor-pointer"><span class="block text-[10px] text-gray-400">8 P. Sin Borde</span><strong class="text-emerald-400">60.000 GS.</strong></button>
@@ -334,8 +467,8 @@
                 <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
                     <div class="food-item bg-[#0B0D0C] border border-emerald-900/30 rounded-xl overflow-hidden flex flex-col justify-between">
                         <div>
-                            <img src="img/bife-chorizo.jpeg" alt="Bife de Chorizo" onclick="openLightbox(this.src, 'Bife de Chorizo')" class="w-full h-40 object-cover cursor-pointer hover:opacity-90 transition-opacity border-b border-emerald-900/30">
-                            <div class="p-4 pb-0"><h4 class="font-bold text-gray-100 text-sm">Bife de Chorizo</h4><p class="text-xs text-gray-400 mt-1">Corte jugoso a la parrilla, con papas fritas o ensalada.</p></div>
+                            <img src="img/parrillita.jpeg" alt="Bife de Chorizo" onclick="openLightbox(this.src, 'Bife de Chorizo')" class="w-full h-40 object-cover cursor-pointer hover:opacity-90 transition-opacity border-b border-emerald-900/30">
+                            <div class="p-4 pb-0"><h4 class="font-bold text-gray-100 text-sm">Bife de Chorizo</h4><p class="text-xs text-gray-400 mt-1">Elige guarnición de papas fritas o ensalada.</p></div>
                         </div>
                         <div class="m-4 mt-4 pt-3 border-t border-emerald-900/20 flex flex-col gap-1 text-xs">
                             <button onclick="addToCart('Bife de Chorizo con Papas', 40000)" class="bg-[#141816] hover:bg-emerald-500 hover:text-black text-gray-300 px-2 py-1.5 rounded-lg border border-emerald-900/50 flex justify-between cursor-pointer"><span>Con Papas:</span> <strong class="text-emerald-400">40.000 GS.</strong></button>
@@ -344,8 +477,8 @@
                     </div>
                     <div class="food-item bg-[#0B0D0C] border border-emerald-900/30 rounded-xl overflow-hidden flex flex-col justify-between">
                         <div>
-                            <img src="img/grille-pollo.jpeg" alt="Grille de Pollo" onclick="openLightbox(this.src, 'Grille de Pollo')" class="w-full h-40 object-cover cursor-pointer hover:opacity-90 transition-opacity border-b border-emerald-900/30">
-                            <div class="p-4 pb-0"><h4 class="font-bold text-gray-100 text-sm">Grille de Pollo</h4><p class="text-xs text-gray-400 mt-1">Pechuga grillada, acompañada de papas fritas o ensalada fresca.</p></div>
+                            <img src="img/parrillita.jpeg" alt="Grille de Pollo" onclick="openLightbox(this.src, 'Grille de Pollo')" class="w-full h-40 object-cover cursor-pointer hover:opacity-90 transition-opacity border-b border-emerald-900/30">
+                            <div class="p-4 pb-0"><h4 class="font-bold text-gray-100 text-sm">Grille de Pollo</h4><p class="text-xs text-gray-400 mt-1">Elige guarnición de papas fritas o ensalada.</p></div>
                         </div>
                         <div class="m-4 mt-4 pt-3 border-t border-emerald-900/20 flex flex-col gap-1 text-xs">
                             <button onclick="addToCart('Grille de Pollo con Papas', 35000)" class="bg-[#141816] hover:bg-emerald-500 hover:text-black text-gray-300 px-2 py-1.5 rounded-lg border border-emerald-900/50 flex justify-between cursor-pointer"><span>Con Papas:</span> <strong class="text-emerald-400">35.000 GS.</strong></button>
@@ -354,42 +487,42 @@
                     </div>
                     <div class="food-item bg-[#0B0D0C] border border-emerald-900/30 rounded-xl overflow-hidden flex flex-col justify-between">
                         <div>
-                            <img src="img/nuggets.jpeg" alt="Nuggets de Pollo" onclick="openLightbox(this.src, 'Nuggets de Pollo')" class="w-full h-40 object-cover cursor-pointer hover:opacity-90 transition-opacity border-b border-emerald-900/30">
-                            <div class="p-4 pb-0"><h4 class="font-bold text-gray-100 text-sm">Nuggets de Pollo</h4><p class="text-xs text-gray-400 mt-1">Porción crujiente de nuggets dorados con salsas.</p></div>
+                            <img src="img/papas-bacon-cheddar.jpeg" alt="Nuggets de Pollo" onclick="openLightbox(this.src, 'Nuggets de Pollo')" class="w-full h-40 object-cover cursor-pointer hover:opacity-90 transition-opacity border-b border-emerald-900/30">
+                            <div class="p-4 pb-0"><h4 class="font-bold text-gray-100 text-sm">Nuggets de Pollo</h4><p class="text-xs text-gray-400 mt-1">Porción crujiente de nuggets.</p></div>
                         </div>
                         <div class="m-4 mt-4 pt-3 border-t border-emerald-900/20 flex items-center justify-between"><span class="font-bold text-emerald-400 text-sm">20.000 GS.</span><button onclick="addToCart('Nuggets de Pollo', 20000)" class="bg-emerald-500/10 hover:bg-emerald-500 hover:text-black text-emerald-400 border border-emerald-500/30 text-xs font-semibold px-3 py-1.5 rounded-lg transition-all cursor-pointer">+ Agregar</button></div>
                     </div>
                     <div class="food-item bg-[#0B0D0C] border border-emerald-900/30 rounded-xl overflow-hidden flex flex-col justify-between">
                         <div>
-                            <img src="img/aros-cebolla.jpeg" alt="Aros de Cebolla" onclick="openLightbox(this.src, 'Aros de Cebolla')" class="w-full h-40 object-cover cursor-pointer hover:opacity-90 transition-opacity border-b border-emerald-900/30">
-                            <div class="p-4 pb-0"><h4 class="font-bold text-gray-100 text-sm">Aros de Cebolla</h4><p class="text-xs text-gray-400 mt-1">Aros dorados y crujientes con aderezo.</p></div>
+                            <img src="img/papas-bacon-cheddar.jpeg" alt="Aros de Cebolla" onclick="openLightbox(this.src, 'Aros de Cebolla')" class="w-full h-40 object-cover cursor-pointer hover:opacity-90 transition-opacity border-b border-emerald-900/30">
+                            <div class="p-4 pb-0"><h4 class="font-bold text-gray-100 text-sm">Aros de Cebolla</h4><p class="text-xs text-gray-400 mt-1">Aros dorados y crujientes.</p></div>
                         </div>
                         <div class="m-4 mt-4 pt-3 border-t border-emerald-900/20 flex items-center justify-between"><span class="font-bold text-emerald-400 text-sm">20.000 GS.</span><button onclick="addToCart('Aros de Cebolla', 20000)" class="bg-emerald-500/10 hover:bg-emerald-500 hover:text-black text-emerald-400 border border-emerald-500/30 text-xs font-semibold px-3 py-1.5 rounded-lg transition-all cursor-pointer">+ Agregar</button></div>
                     </div>
                     <div class="food-item bg-[#0B0D0C] border border-emerald-900/30 rounded-xl overflow-hidden flex flex-col justify-between">
                         <div>
-                            <img src="img/papas-tradicionales.jpeg" alt="Papa Frita Tradicional" onclick="openLightbox(this.src, 'Papa Frita Tradicional')" class="w-full h-40 object-cover cursor-pointer hover:opacity-90 transition-opacity border-b border-emerald-900/30">
-                            <div class="p-4 pb-0"><h4 class="font-bold text-gray-100 text-sm">Papa Frita Tradicional</h4><p class="text-xs text-gray-400 mt-1">Clásicas papas bastón recién fritas, crocantes y saladas.</p></div>
+                            <img src="img/papas-bacon-cheddar.jpeg" alt="Papa Frita Tradicional" onclick="openLightbox(this.src, 'Papa Frita Tradicional')" class="w-full h-40 object-cover cursor-pointer hover:opacity-90 transition-opacity border-b border-emerald-900/30">
+                            <div class="p-4 pb-0"><h4 class="font-bold text-gray-100 text-sm">Papa Frita Tradicional</h4><p class="text-xs text-gray-400 mt-1">Clásicas papas bastón.</p></div>
                         </div>
                         <div class="m-4 mt-4 pt-3 border-t border-emerald-900/20 flex items-center justify-between"><span class="font-bold text-emerald-400 text-sm">20.000 GS.</span><button onclick="addToCart('Papa Frita Tradicional', 20000)" class="bg-emerald-500/10 hover:bg-emerald-500 hover:text-black text-emerald-400 border border-emerald-500/30 text-xs font-semibold px-3 py-1.5 rounded-lg transition-all cursor-pointer">+ Agregar</button></div>
                     </div>
                     <div class="food-item bg-[#0B0D0C] border border-emerald-900/30 rounded-xl overflow-hidden flex flex-col justify-between">
                         <div>
                             <img src="img/papas-bacon-cheddar.jpeg" alt="Papa Frita con Bacon y Cheddar" onclick="openLightbox(this.src, 'Papa Frita con Bacon y Cheddar')" class="w-full h-40 object-cover cursor-pointer hover:opacity-90 transition-opacity border-b border-emerald-900/30">
-                            <div class="p-4 pb-0"><h4 class="font-bold text-gray-100 text-sm">Papa Frita con Bacon y Cheddar</h4><p class="text-xs text-gray-400 mt-1">Papas con panceta crocante y abundante cheddar fundido.</p></div>
+                            <div class="p-4 pb-0"><h4 class="font-bold text-gray-100 text-sm">Papa Frita con Bacon y Cheddar</h4><p class="text-xs text-gray-400 mt-1">Papas con panceta crocante y cheddar fundido.</p></div>
                         </div>
                         <div class="m-4 mt-4 pt-3 border-t border-emerald-900/20 flex items-center justify-between"><span class="font-bold text-emerald-400 text-sm">25.000 GS.</span><button onclick="addToCart('Papa Frita con Bacon y Cheddar', 25000)" class="bg-emerald-500/10 hover:bg-emerald-500 hover:text-black text-emerald-400 border border-emerald-500/30 text-xs font-semibold px-3 py-1.5 rounded-lg transition-all cursor-pointer">+ Agregar</button></div>
                     </div>
                     <div class="food-item bg-[#0B0D0C] border border-emerald-900/30 rounded-xl overflow-hidden flex flex-col justify-between">
                         <div>
-                            <img src="img/picada-mixta.jpeg" alt="Picada Mixta" onclick="openLightbox(this.src, 'Picada Mixta')" class="w-full h-40 object-cover cursor-pointer hover:opacity-90 transition-opacity border-b border-emerald-900/30">
-                            <div class="p-4 pb-0"><h4 class="font-bold text-gray-100 text-sm">Picada Mixta</h4><p class="text-xs text-gray-400 mt-1">Variedad de carnes, embutidos y papas para compartir.</p></div>
+                            <img src="img/parrillita.jpeg" alt="Picada Mixta" onclick="openLightbox(this.src, 'Picada Mixta')" class="w-full h-40 object-cover cursor-pointer hover:opacity-90 transition-opacity border-b border-emerald-900/30">
+                            <div class="p-4 pb-0"><h4 class="font-bold text-gray-100 text-sm">Picada Mixta</h4><p class="text-xs text-gray-400 mt-1">Variedad para picar y compartir.</p></div>
                         </div>
                         <div class="m-4 mt-4 pt-3 border-t border-emerald-900/20 flex items-center justify-between"><span class="font-bold text-emerald-400 text-sm">30.000 GS.</span><button onclick="addToCart('Picada Mixta', 30000)" class="bg-emerald-500/10 hover:bg-emerald-500 hover:text-black text-emerald-400 border border-emerald-500/30 text-xs font-semibold px-3 py-1.5 rounded-lg transition-all cursor-pointer">+ Agregar</button></div>
                     </div>
                     <div class="food-item bg-[#0B0D0C] border border-emerald-900/30 rounded-xl overflow-hidden flex flex-col justify-between">
                         <div>
-                            <img src="img/picada-fria.jpeg" alt="Picada Fría" onclick="openLightbox(this.src, 'Picada Fría')" class="w-full h-40 object-cover cursor-pointer hover:opacity-90 transition-opacity border-b border-emerald-900/30">
+                            <img src="img/parrillita.jpeg" alt="Picada Fría" onclick="openLightbox(this.src, 'Picada Fría')" class="w-full h-40 object-cover cursor-pointer hover:opacity-90 transition-opacity border-b border-emerald-900/30">
                             <div class="p-4 pb-0"><h4 class="font-bold text-gray-100 text-sm">Picada Fría</h4><p class="text-xs text-gray-400 mt-1">Aceitunas, huevo de codorniz, queso, pepinillos, jamón, peperoni y salsa pesto.</p></div>
                         </div>
                         <div class="m-4 mt-4 pt-3 border-t border-emerald-900/20 flex items-center justify-between"><span class="font-bold text-emerald-400 text-sm">60.000 GS.</span><button onclick="addToCart('Picada Fría', 60000)" class="bg-emerald-500/10 hover:bg-emerald-500 hover:text-black text-emerald-400 border border-emerald-500/30 text-xs font-semibold px-3 py-1.5 rounded-lg transition-all cursor-pointer">+ Agregar</button></div>
@@ -403,21 +536,196 @@
                     </div>
                     <div class="food-item bg-[#0B0D0C] border border-emerald-900/30 rounded-xl overflow-hidden flex flex-col justify-between">
                         <div>
-                            <img src="img/parrillita-4.jpeg" alt="Parrillita Tradicional (4 Personas)" onclick="openLightbox(this.src, 'Parrillita Tradicional (4 Personas)')" class="w-full h-40 object-cover cursor-pointer hover:opacity-90 transition-opacity border-b border-emerald-900/30">
-                            <div class="p-4 pb-0"><h4 class="font-bold text-gray-100 text-sm">Parrillita Tradicional (4 Personas)</h4><p class="text-xs text-gray-400 mt-1">Abundante parrilla de tapa cuadril, cerdo, pollo, chorizo, mandioca, mbeju y verduras.</p></div>
+                            <img src="img/parrillita.jpeg" alt="Parrillita Tradicional (4 Personas)" onclick="openLightbox(this.src, 'Parrillita Tradicional (4 Personas)')" class="w-full h-40 object-cover cursor-pointer hover:opacity-90 transition-opacity border-b border-emerald-900/30">
+                            <div class="p-4 pb-0"><h4 class="font-bold text-gray-100 text-sm">Parrillita Tradicional (4 Personas)</h4><p class="text-xs text-gray-400 mt-1">Tapa cuadril, cerdo, mandioca, verduras salteadas, mbeju, pollo, aros de cebolla, sopa y chorizo parrillero.</p></div>
                         </div>
                         <div class="m-4 mt-4 pt-3 border-t border-emerald-900/20 flex items-center justify-between"><span class="font-bold text-emerald-400 text-sm">150.000 GS.</span><button onclick="addToCart('Parrillita Tradicional (4 Personas)', 150000)" class="bg-emerald-500/10 hover:bg-emerald-500 hover:text-black text-emerald-400 border border-emerald-500/30 text-xs font-semibold px-3 py-1.5 rounded-lg transition-all cursor-pointer">+ Agregar</button></div>
                     </div>
                 </div>
             </div>
 
-            <!-- 7. BEBIDAS (Sin foto para no saturar, según pedido) -->
-            <!-- ... las secciones de bebidas sin alcohol, cervezas y tragos siguen igual ... -->
+            <!-- 7. BEBIDAS SIN ALCOHOL -->
+            <div class="menu-section bg-[#141816]/60 border border-emerald-900/40 rounded-2xl p-6 shadow-xl">
+                <div class="mb-6 pb-3 border-b border-emerald-900/40">
+                    <h2 class="text-xl font-bold text-white tracking-wide flex items-center gap-2"><span class="w-2.5 h-2.5 rounded-full bg-emerald-500"></span> Bebidas Sin Alcohol</h2>
+                    <p class="text-xs text-gray-400 mt-1">Gaseosas, aguas, energizantes y jugos naturales</p>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs">
+                    <div class="food-item bg-[#0B0D0C] border border-emerald-900/30 rounded-xl p-3 flex items-center justify-between"><span class="font-medium text-gray-200">1. Coca Cola 250 ml</span><div class="flex items-center gap-2"><strong class="text-emerald-400">5.000 GS.</strong><button onclick="addToCart('Coca Cola 250 ml', 5000)" class="bg-emerald-500/10 hover:bg-emerald-500 hover:text-black text-emerald-400 border border-emerald-500/30 px-2.5 py-1 rounded-lg cursor-pointer">+</button></div></div>
+                    <div class="food-item bg-[#0B0D0C] border border-emerald-900/30 rounded-xl p-3 flex items-center justify-between"><span class="font-medium text-gray-200">2. Coca Cola 500 ml</span><div class="flex items-center gap-2"><strong class="text-emerald-400">10.000 GS.</strong><button onclick="addToCart('Coca Cola 500 ml', 10000)" class="bg-emerald-500/10 hover:bg-emerald-500 hover:text-black text-emerald-400 border border-emerald-500/30 px-2.5 py-1 rounded-lg cursor-pointer">+</button></div></div>
+                    <div class="food-item bg-[#0B0D0C] border border-emerald-900/30 rounded-xl p-3 flex items-center justify-between"><span class="font-medium text-gray-200">3. Coca Cola 1 Litro</span><div class="flex items-center gap-2"><strong class="text-emerald-400">12.000 GS.</strong><button onclick="addToCart('Coca Cola 1 Litro', 12000)" class="bg-emerald-500/10 hover:bg-emerald-500 hover:text-black text-emerald-400 border border-emerald-500/30 px-2.5 py-1 rounded-lg cursor-pointer">+</button></div></div>
+                    <div class="food-item bg-[#0B0D0C] border border-emerald-900/30 rounded-xl p-3 flex items-center justify-between"><span class="font-medium text-gray-200">4. Coca Cola 1½</span><div class="flex items-center gap-2"><strong class="text-emerald-400">17.000 GS.</strong><button onclick="addToCart('Coca Cola 1½', 17000)" class="bg-emerald-500/10 hover:bg-emerald-500 hover:text-black text-emerald-400 border border-emerald-500/30 px-2.5 py-1 rounded-lg cursor-pointer">+</button></div></div>
+                    <div class="food-item bg-[#0B0D0C] border border-emerald-900/30 rounded-xl p-3 flex items-center justify-between"><span class="font-medium text-gray-200">5. Coca Cola 2 Litros</span><div class="flex items-center gap-2"><strong class="text-emerald-400">20.000 GS.</strong><button onclick="addToCart('Coca Cola 2 Litros', 20000)" class="bg-emerald-500/10 hover:bg-emerald-500 hover:text-black text-emerald-400 border border-emerald-500/30 px-2.5 py-1 rounded-lg cursor-pointer">+</button></div></div>
+                    <div class="food-item bg-[#0B0D0C] border border-emerald-900/30 rounded-xl p-3 flex items-center justify-between"><span class="font-medium text-gray-200">6. Agua Sin Gas</span><div class="flex items-center gap-2"><strong class="text-emerald-400">5.000 GS.</strong><button onclick="addToCart('Agua Sin Gas', 5000)" class="bg-emerald-500/10 hover:bg-emerald-500 hover:text-black text-emerald-400 border border-emerald-500/30 px-2.5 py-1 rounded-lg cursor-pointer">+</button></div></div>
+                    <div class="food-item bg-[#0B0D0C] border border-emerald-900/30 rounded-xl p-3 flex items-center justify-between"><span class="font-medium text-gray-200">7. Agua Con Gas</span><div class="flex items-center gap-2"><strong class="text-emerald-400">6.000 GS.</strong><button onclick="addToCart('Agua Con Gas', 6000)" class="bg-emerald-500/10 hover:bg-emerald-500 hover:text-black text-emerald-400 border border-emerald-500/30 px-2.5 py-1 rounded-lg cursor-pointer">+</button></div></div>
+                    <div class="food-item bg-[#0B0D0C] border border-emerald-900/30 rounded-xl p-3 flex items-center justify-between"><span class="font-medium text-gray-200">8. Agua Tónica</span><div class="flex items-center gap-2"><strong class="text-emerald-400">8.000 GS.</strong><button onclick="addToCart('Agua Tónica', 8000)" class="bg-emerald-500/10 hover:bg-emerald-500 hover:text-black text-emerald-400 border border-emerald-500/30 px-2.5 py-1 rounded-lg cursor-pointer">+</button></div></div>
+                    <div class="food-item bg-[#0B0D0C] border border-emerald-900/30 rounded-xl p-3 flex items-center justify-between"><span class="font-medium text-gray-200">9. Energizante</span><div class="flex items-center gap-2"><strong class="text-emerald-400">18.000 GS.</strong><button onclick="addToCart('Energizante', 18000)" class="bg-emerald-500/10 hover:bg-emerald-500 hover:text-black text-emerald-400 border border-emerald-500/30 px-2.5 py-1 rounded-lg cursor-pointer">+</button></div></div>
+                    <div class="food-item bg-[#0B0D0C] border border-emerald-900/30 rounded-xl p-3 flex items-center justify-between"><span class="font-medium text-gray-200">10. Powerade 1 Litro</span><div class="flex items-center gap-2"><strong class="text-emerald-400">17.000 GS.</strong><button onclick="addToCart('Powerade 1 Litro', 17000)" class="bg-emerald-500/10 hover:bg-emerald-500 hover:text-black text-emerald-400 border border-emerald-500/30 px-2.5 py-1 rounded-lg cursor-pointer">+</button></div></div>
+                    <div class="food-item bg-[#0B0D0C] border border-emerald-900/30 rounded-xl p-3 flex items-center justify-between"><span class="font-medium text-gray-200">11. Jugo Natural de Naranja 300 ml</span><div class="flex items-center gap-2"><strong class="text-emerald-400">8.000 GS.</strong><button onclick="addToCart('Jugo Natural Naranja 300 ml', 8000)" class="bg-emerald-500/10 hover:bg-emerald-500 hover:text-black text-emerald-400 border border-emerald-500/30 px-2.5 py-1 rounded-lg cursor-pointer">+</button></div></div>
+                    <div class="food-item bg-[#0B0D0C] border border-emerald-900/30 rounded-xl p-3 flex items-center justify-between"><span class="font-medium text-gray-200">12. Jugo Natural de Durazno 300 ml</span><div class="flex items-center gap-2"><strong class="text-emerald-400">8.000 GS.</strong><button onclick="addToCart('Jugo Natural Durazno 300 ml', 8000)" class="bg-emerald-500/10 hover:bg-emerald-500 hover:text-black text-emerald-400 border border-emerald-500/30 px-2.5 py-1 rounded-lg cursor-pointer">+</button></div></div>
+                    <div class="food-item bg-[#0B0D0C] border border-emerald-900/30 rounded-xl p-3 flex items-center justify-between"><span class="font-medium text-gray-200">13. Jugo Natural de Piña 300 ml</span><div class="flex items-center gap-2"><strong class="text-emerald-400">8.000 GS.</strong><button onclick="addToCart('Jugo Natural Piña 300 ml', 8000)" class="bg-emerald-500/10 hover:bg-emerald-500 hover:text-black text-emerald-400 border border-emerald-500/30 px-2.5 py-1 rounded-lg cursor-pointer">+</button></div></div>
+                    <div class="food-item bg-[#0B0D0C] border border-emerald-900/30 rounded-xl p-3 flex items-center justify-between"><span class="font-medium text-gray-200">14. Jarra de Jugo de Naranja</span><div class="flex items-center gap-2"><strong class="text-emerald-400">30.000 GS.</strong><button onclick="addToCart('Jarra Jugo Naranja', 30000)" class="bg-emerald-500/10 hover:bg-emerald-500 hover:text-black text-emerald-400 border border-emerald-500/30 px-2.5 py-1 rounded-lg cursor-pointer">+</button></div></div>
+                    <div class="food-item bg-[#0B0D0C] border border-emerald-900/30 rounded-xl p-3 flex items-center justify-between"><span class="font-medium text-gray-200">15. Jarra de Jugo de Durazno</span><div class="flex items-center gap-2"><strong class="text-emerald-400">40.000 GS.</strong><button onclick="addToCart('Jarra Jugo Durazno', 40000)" class="bg-emerald-500/10 hover:bg-emerald-500 hover:text-black text-emerald-400 border border-emerald-500/30 px-2.5 py-1 rounded-lg cursor-pointer">+</button></div></div>
+                    <div class="food-item bg-[#0B0D0C] border border-emerald-900/30 rounded-xl p-3 flex items-center justify-between"><span class="font-medium text-gray-200">16. Jarra de Jugo de Piña</span><div class="flex items-center gap-2"><strong class="text-emerald-400">35.000 GS.</strong><button onclick="addToCart('Jarra Jugo Piña', 35000)" class="bg-emerald-500/10 hover:bg-emerald-500 hover:text-black text-emerald-400 border border-emerald-500/30 px-2.5 py-1 rounded-lg cursor-pointer">+</button></div></div>
+                    <div class="food-item bg-[#0B0D0C] border border-emerald-900/30 rounded-xl p-3 flex items-center justify-between"><span class="font-medium text-gray-200">17. Jugo del Valle 1 Litro</span><div class="flex items-center gap-2"><strong class="text-emerald-400">15.000 GS.</strong><button onclick="addToCart('Jugo del Valle 1 Litro', 15000)" class="bg-emerald-500/10 hover:bg-emerald-500 hover:text-black text-emerald-400 border border-emerald-500/30 px-2.5 py-1 rounded-lg cursor-pointer">+</button></div></div>
+                    <div class="food-item bg-[#0B0D0C] border border-emerald-900/30 rounded-xl p-3 flex items-center justify-between"><span class="font-medium text-gray-200">18. Jugo del Valle 200 ml</span><div class="flex items-center gap-2"><strong class="text-emerald-400">5.000 GS.</strong><button onclick="addToCart('Jugo del Valle 200 ml', 5000)" class="bg-emerald-500/10 hover:bg-emerald-500 hover:text-black text-emerald-400 border border-emerald-500/30 px-2.5 py-1 rounded-lg cursor-pointer">+</button></div></div>
+                    <div class="food-item bg-[#0B0D0C] border border-emerald-900/30 rounded-xl p-3 flex items-center justify-between"><span class="font-medium text-gray-200">19. Powerade 500 ml</span><div class="flex items-center gap-2"><strong class="text-emerald-400">12.000 GS.</strong><button onclick="addToCart('Powerade 500 ml', 12000)" class="bg-emerald-500/10 hover:bg-emerald-500 hover:text-black text-emerald-400 border border-emerald-500/30 px-2.5 py-1 rounded-lg cursor-pointer">+</button></div></div>
+                </div>
+            </div>
+
+            <!-- 8. CERVEZAS -->
+            <div class="menu-section bg-[#141816]/60 border border-emerald-900/40 rounded-2xl p-6 shadow-xl">
+                <div class="mb-6 pb-3 border-b border-emerald-900/40">
+                    <h2 class="text-xl font-bold text-white tracking-wide flex items-center gap-2"><span class="w-2.5 h-2.5 rounded-full bg-emerald-500"></span> Cervezas</h2>
+                    <p class="text-xs text-gray-400 mt-1">Chopp, latas, botellas y torres bien frías</p>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs">
+                    <div class="food-item bg-[#0B0D0C] border border-emerald-900/30 rounded-xl p-3 flex items-center justify-between"><span class="font-medium text-gray-200">1. Chopp Munich 300 ml</span><div class="flex items-center gap-2"><strong class="text-emerald-400">10.000 GS.</strong><button onclick="addToCart('Chopp Munich 300 ml', 10000)" class="bg-emerald-500/10 hover:bg-emerald-500 hover:text-black text-emerald-400 border border-emerald-500/30 px-2.5 py-1 rounded-lg cursor-pointer">+</button></div></div>
+                    <div class="food-item bg-[#0B0D0C] border border-emerald-900/30 rounded-xl p-3 flex items-center justify-between"><span class="font-medium text-gray-200">2. Chopp Munich 500 ml</span><div class="flex items-center gap-2"><strong class="text-emerald-400">17.000 GS.</strong><button onclick="addToCart('Chopp Munich 500 ml', 17000)" class="bg-emerald-500/10 hover:bg-emerald-500 hover:text-black text-emerald-400 border border-emerald-500/30 px-2.5 py-1 rounded-lg cursor-pointer">+</button></div></div>
+                    <div class="food-item bg-[#0B0D0C] border border-emerald-900/30 rounded-xl p-3 flex items-center justify-between"><span class="font-medium text-gray-200">3. Promo Chop 500 ml (2x)</span><div class="flex items-center gap-2"><strong class="text-emerald-400">30.000 GS.</strong><button onclick="addToCart('Promo Chop 500 ml (2x)', 30000)" class="bg-emerald-500/10 hover:bg-emerald-500 hover:text-black text-emerald-400 border border-emerald-500/30 px-2.5 py-1 rounded-lg cursor-pointer">+</button></div></div>
+                    <div class="food-item bg-[#0B0D0C] border border-emerald-900/30 rounded-xl p-3 flex items-center justify-between"><span class="font-medium text-gray-200">4. Munich Original 600 ml</span><div class="flex items-center gap-2"><strong class="text-emerald-400">10.000 GS.</strong><button onclick="addToCart('Munich Original 600 ml', 10000)" class="bg-emerald-500/10 hover:bg-emerald-500 hover:text-black text-emerald-400 border border-emerald-500/30 px-2.5 py-1 rounded-lg cursor-pointer">+</button></div></div>
+                    <div class="food-item bg-[#0B0D0C] border border-emerald-900/30 rounded-xl p-3 flex items-center justify-between"><span class="font-medium text-gray-200">5. Múnich Ultra 600 ml</span><div class="flex items-center gap-2"><strong class="text-emerald-400">14.000 GS.</strong><button onclick="addToCart('Múnich Ultra 600 ml', 14000)" class="bg-emerald-500/10 hover:bg-emerald-500 hover:text-black text-emerald-400 border border-emerald-500/30 px-2.5 py-1 rounded-lg cursor-pointer">+</button></div></div>
+                    <div class="food-item bg-[#0B0D0C] border border-emerald-900/30 rounded-xl p-3 flex items-center justify-between"><span class="font-medium text-gray-200">6. Skol 1 Litro</span><div class="flex items-center gap-2"><strong class="text-emerald-400">12.000 GS.</strong><button onclick="addToCart('Skol 1 Litro', 12000)" class="bg-emerald-500/10 hover:bg-emerald-500 hover:text-black text-emerald-400 border border-emerald-500/30 px-2.5 py-1 rounded-lg cursor-pointer">+</button></div></div>
+                    <div class="food-item bg-[#0B0D0C] border border-emerald-900/30 rounded-xl p-3 flex items-center justify-between"><span class="font-medium text-gray-200">7. Ouro Fino 1 Litro</span><div class="flex items-center gap-2"><strong class="text-emerald-400">10.000 GS.</strong><button onclick="addToCart('Ouro Fino 1 Litro', 10000)" class="bg-emerald-500/10 hover:bg-emerald-500 hover:text-black text-emerald-400 border border-emerald-500/30 px-2.5 py-1 rounded-lg cursor-pointer">+</button></div></div>
+                    <div class="food-item bg-[#0B0D0C] border border-emerald-900/30 rounded-xl p-3 flex items-center justify-between"><span class="font-medium text-gray-200">8. Brahma 1 Litro</span><div class="flex items-center gap-2"><strong class="text-emerald-400">10.000 GS.</strong><button onclick="addToCart('Brahma 1 Litro', 10000)" class="bg-emerald-500/10 hover:bg-emerald-500 hover:text-black text-emerald-400 border border-emerald-500/30 px-2.5 py-1 rounded-lg cursor-pointer">+</button></div></div>
+                    <div class="food-item bg-[#0B0D0C] border border-emerald-900/30 rounded-xl p-3 flex items-center justify-between"><span class="font-medium text-gray-200">9. Brahma Subzero 1 Litro</span><div class="flex items-center gap-2"><strong class="text-emerald-400">10.000 GS.</strong><button onclick="addToCart('Brahma Subzero 1 Litro', 10000)" class="bg-emerald-500/10 hover:bg-emerald-500 hover:text-black text-emerald-400 border border-emerald-500/30 px-2.5 py-1 rounded-lg cursor-pointer">+</button></div></div>
+                    <div class="food-item bg-[#0B0D0C] border border-emerald-900/30 rounded-xl p-3 flex items-center justify-between"><span class="font-medium text-gray-200">10. Skol 275 ml</span><div class="flex items-center gap-2"><strong class="text-emerald-400">7.000 GS.</strong><button onclick="addToCart('Skol 275 ml', 7000)" class="bg-emerald-500/10 hover:bg-emerald-500 hover:text-black text-emerald-400 border border-emerald-500/30 px-2.5 py-1 rounded-lg cursor-pointer">+</button></div></div>
+                    <div class="food-item bg-[#0B0D0C] border border-emerald-900/30 rounded-xl p-3 flex items-center justify-between"><span class="font-medium text-gray-200">11. Bud66 310 ml</span><div class="flex items-center gap-2"><strong class="text-emerald-400">7.000 GS.</strong><button onclick="addToCart('Bud66 310 ml', 7000)" class="bg-emerald-500/10 hover:bg-emerald-500 hover:text-black text-emerald-400 border border-emerald-500/30 px-2.5 py-1 rounded-lg cursor-pointer">+</button></div></div>
+                    <div class="food-item bg-[#0B0D0C] border border-emerald-900/30 rounded-xl p-3 flex items-center justify-between"><span class="font-medium text-gray-200">12. Michelob Ultra 710 ml</span><div class="flex items-center gap-2"><strong class="text-emerald-400">12.000 GS.</strong><button onclick="addToCart('Michelob Ultra 710 ml', 12000)" class="bg-emerald-500/10 hover:bg-emerald-500 hover:text-black text-emerald-400 border border-emerald-500/30 px-2.5 py-1 rounded-lg cursor-pointer">+</button></div></div>
+                    <div class="food-item bg-[#0B0D0C] border border-emerald-900/30 rounded-xl p-3 flex items-center justify-between"><span class="font-medium text-gray-200">13. Bud66 710 ml</span><div class="flex items-center gap-2"><strong class="text-emerald-400">15.000 GS.</strong><button onclick="addToCart('Bud66 710 ml', 15000)" class="bg-emerald-500/10 hover:bg-emerald-500 hover:text-black text-emerald-400 border border-emerald-500/30 px-2.5 py-1 rounded-lg cursor-pointer">+</button></div></div>
+                    <div class="food-item bg-[#0B0D0C] border border-emerald-900/30 rounded-xl p-3 flex items-center justify-between"><span class="font-medium text-gray-200">14. Michelob 269</span><div class="flex items-center gap-2"><strong class="text-emerald-400">5.000 GS.</strong><button onclick="addToCart('Michelob 269', 5000)" class="bg-emerald-500/10 hover:bg-emerald-500 hover:text-black text-emerald-400 border border-emerald-500/30 px-2.5 py-1 rounded-lg cursor-pointer">+</button></div></div>
+                    <div class="food-item bg-[#0B0D0C] border border-emerald-900/30 rounded-xl p-3 flex items-center justify-between"><span class="font-medium text-gray-200">15. Torre Chop</span><div class="flex items-center gap-2"><strong class="text-emerald-400">70.000 GS.</strong><button onclick="addToCart('Torre Chop', 70000)" class="bg-emerald-500/10 hover:bg-emerald-500 hover:text-black text-emerald-400 border border-emerald-500/30 px-2.5 py-1 rounded-lg cursor-pointer">+</button></div></div>
+                    <div class="food-item bg-[#0B0D0C] border border-emerald-900/30 rounded-xl p-3 flex items-center justify-between"><span class="font-medium text-gray-200">16. Múnich Ultra 300 ml</span><div class="flex items-center gap-2"><strong class="text-emerald-400">7.000 GS.</strong><button onclick="addToCart('Múnich Ultra 300 ml', 7000)" class="bg-emerald-500/10 hover:bg-emerald-500 hover:text-black text-emerald-400 border border-emerald-500/30 px-2.5 py-1 rounded-lg cursor-pointer">+</button></div></div>
+                    <div class="food-item bg-[#0B0D0C] border border-emerald-900/30 rounded-xl p-3 flex items-center justify-between"><span class="font-medium text-gray-200">17. Múnich Original</span><div class="flex items-center gap-2"><strong class="text-emerald-400">5.000 GS.</strong><button onclick="addToCart('Múnich Original', 5000)" class="bg-emerald-500/10 hover:bg-emerald-500 hover:text-black text-emerald-400 border border-emerald-500/30 px-2.5 py-1 rounded-lg cursor-pointer">+</button></div></div>
+                </div>
+            </div>
+
+            <!-- 9. TRAGOS -->
+            <div class="menu-section bg-[#141816]/60 border border-emerald-900/40 rounded-2xl p-6 shadow-xl">
+                <div class="mb-6 pb-3 border-b border-emerald-900/40">
+                    <h2 class="text-xl font-bold text-white tracking-wide flex items-center gap-2"><span class="w-2.5 h-2.5 rounded-full bg-emerald-500"></span> Tragos</h2>
+                    <p class="text-xs text-gray-400 mt-1">Coctelería y jarras especiales</p>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs">
+                    <div class="food-item bg-[#0B0D0C] border border-emerald-900/30 rounded-xl p-3 flex items-center justify-between"><span class="font-medium text-gray-200">1. Caipiriña</span><div class="flex items-center gap-2"><strong class="text-emerald-400">20.000 GS.</strong><button onclick="addToCart('Caipiriña', 20000)" class="bg-emerald-500/10 hover:bg-emerald-500 hover:text-black text-emerald-400 border border-emerald-500/30 px-2.5 py-1 rounded-lg cursor-pointer">+</button></div></div>
+                    <div class="food-item bg-[#0B0D0C] border border-emerald-900/30 rounded-xl p-3 flex items-center justify-between"><span class="font-medium text-gray-200">2. Caipiriña Jarra</span><div class="flex items-center gap-2"><strong class="text-emerald-400">45.000 GS.</strong><button onclick="addToCart('Caipiriña Jarra', 45000)" class="bg-emerald-500/10 hover:bg-emerald-500 hover:text-black text-emerald-400 border border-emerald-500/30 px-2.5 py-1 rounded-lg cursor-pointer">+</button></div></div>
+                    <div class="food-item bg-[#0B0D0C] border border-emerald-900/30 rounded-xl p-3 flex items-center justify-between"><span class="font-medium text-gray-200">3. Caipiruva</span><div class="flex items-center gap-2"><strong class="text-emerald-400">25.000 GS.</strong><button onclick="addToCart('Caipiruva', 25000)" class="bg-emerald-500/10 hover:bg-emerald-500 hover:text-black text-emerald-400 border border-emerald-500/30 px-2.5 py-1 rounded-lg cursor-pointer">+</button></div></div>
+                    <div class="food-item bg-[#0B0D0C] border border-emerald-900/30 rounded-xl p-3 flex items-center justify-between"><span class="font-medium text-gray-200">4. Caipicorona</span><div class="flex items-center gap-2"><strong class="text-emerald-400">30.000 GS.</strong><button onclick="addToCart('Caipicorona', 30000)" class="bg-emerald-500/10 hover:bg-emerald-500 hover:text-black text-emerald-400 border border-emerald-500/30 px-2.5 py-1 rounded-lg cursor-pointer">+</button></div></div>
+                    <div class="food-item bg-[#0B0D0C] border border-emerald-900/30 rounded-xl p-3 flex items-center justify-between"><span class="font-medium text-gray-200">5. Mojito</span><div class="flex items-center gap-2"><strong class="text-emerald-400">20.000 GS.</strong><button onclick="addToCart('Mojito', 20000)" class="bg-emerald-500/10 hover:bg-emerald-500 hover:text-black text-emerald-400 border border-emerald-500/30 px-2.5 py-1 rounded-lg cursor-pointer">+</button></div></div>
+                    <div class="food-item bg-[#0B0D0C] border border-emerald-900/30 rounded-xl p-3 flex items-center justify-between"><span class="font-medium text-gray-200">6. Piña Colada</span><div class="flex items-center gap-2"><strong class="text-emerald-400">25.000 GS.</strong><button onclick="addToCart('Piña Colada', 25000)" class="bg-emerald-500/10 hover:bg-emerald-500 hover:text-black text-emerald-400 border border-emerald-500/30 px-2.5 py-1 rounded-lg cursor-pointer">+</button></div></div>
+                    <div class="food-item bg-[#0B0D0C] border border-emerald-900/30 rounded-xl p-3 flex items-center justify-between"><span class="font-medium text-gray-200">7. Daiquiri de Durazno</span><div class="flex items-center gap-2"><strong class="text-emerald-400">25.000 GS.</strong><button onclick="addToCart('Daiquiri de Durazno', 25000)" class="bg-emerald-500/10 hover:bg-emerald-500 hover:text-black text-emerald-400 border border-emerald-500/30 px-2.5 py-1 rounded-lg cursor-pointer">+</button></div></div>
+                    <div class="food-item bg-[#0B0D0C] border border-emerald-900/30 rounded-xl p-3 flex items-center justify-between"><span class="font-medium text-gray-200">8. Daiquiri de Frutilla</span><div class="flex items-center gap-2"><strong class="text-emerald-400">25.000 GS.</strong><button onclick="addToCart('Daiquiri de Frutilla', 25000)" class="bg-emerald-500/10 hover:bg-emerald-500 hover:text-black text-emerald-400 border border-emerald-500/30 px-2.5 py-1 rounded-lg cursor-pointer">+</button></div></div>
+                    <div class="food-item bg-[#0B0D0C] border border-emerald-900/30 rounded-xl p-3 flex items-center justify-between"><span class="font-medium text-gray-200">9. Negroni</span><div class="flex items-center gap-2"><strong class="text-emerald-400">27.000 GS.</strong><button onclick="addToCart('Negroni', 27000)" class="bg-emerald-500/10 hover:bg-emerald-500 hover:text-black text-emerald-400 border border-emerald-500/30 px-2.5 py-1 rounded-lg cursor-pointer">+</button></div></div>
+                    <div class="food-item bg-[#0B0D0C] border border-emerald-900/30 rounded-xl p-3 flex items-center justify-between"><span class="font-medium text-gray-200">10. Fernet</span><div class="flex items-center gap-2"><strong class="text-emerald-400">17.000 GS.</strong><button onclick="addToCart('Fernet', 17000)" class="bg-emerald-500/10 hover:bg-emerald-500 hover:text-black text-emerald-400 border border-emerald-500/30 px-2.5 py-1 rounded-lg cursor-pointer">+</button></div></div>
+                    <div class="food-item bg-[#0B0D0C] border border-emerald-900/30 rounded-xl p-3 flex items-center justify-between"><span class="font-medium text-gray-200">11. Esperma de Pitufo</span><div class="flex items-center gap-2"><strong class="text-emerald-400">25.000 GS.</strong><button onclick="addToCart('Esperma de Pitufo', 25000)" class="bg-emerald-500/10 hover:bg-emerald-500 hover:text-black text-emerald-400 border border-emerald-500/30 px-2.5 py-1 rounded-lg cursor-pointer">+</button></div></div>
+                    <div class="food-item bg-[#0B0D0C] border border-emerald-900/30 rounded-xl p-3 flex items-center justify-between"><span class="font-medium text-gray-200">12. Destornillador</span><div class="flex items-center gap-2"><strong class="text-emerald-400">25.000 GS.</strong><button onclick="addToCart('Destornillador', 25000)" class="bg-emerald-500/10 hover:bg-emerald-500 hover:text-black text-emerald-400 border border-emerald-500/30 px-2.5 py-1 rounded-lg cursor-pointer">+</button></div></div>
+                    <div class="food-item bg-[#0B0D0C] border border-emerald-900/30 rounded-xl p-3 flex items-center justify-between"><span class="font-medium text-gray-200">13. Gin Tonic</span><div class="flex items-center gap-2"><strong class="text-emerald-400">35.000 GS.</strong><button onclick="addToCart('Gin Tonic', 35000)" class="bg-emerald-500/10 hover:bg-emerald-500 hover:text-black text-emerald-400 border border-emerald-500/30 px-2.5 py-1 rounded-lg cursor-pointer">+</button></div></div>
+                    <div class="food-item bg-[#0B0D0C] border border-emerald-900/30 rounded-xl p-3 flex items-center justify-between"><span class="font-medium text-gray-200">14. Aperol Split</span><div class="flex items-center gap-2"><strong class="text-emerald-400">35.000 GS.</strong><button onclick="addToCart('Aperol Split', 35000)" class="bg-emerald-500/10 hover:bg-emerald-500 hover:text-black text-emerald-400 border border-emerald-500/30 px-2.5 py-1 rounded-lg cursor-pointer">+</button></div></div>
+                    <div class="food-item bg-[#0B0D0C] border border-emerald-900/30 rounded-xl p-3 flex items-center justify-between"><span class="font-medium text-gray-200">15. Sex and the Beach</span><div class="flex items-center gap-2"><strong class="text-emerald-400">25.000 GS.</strong><button onclick="addToCart('Sex and the Beach', 25000)" class="bg-emerald-500/10 hover:bg-emerald-500 hover:text-black text-emerald-400 border border-emerald-500/30 px-2.5 py-1 rounded-lg cursor-pointer">+</button></div></div>
+                    <div class="food-item bg-[#0B0D0C] border border-emerald-900/30 rounded-xl p-3 flex items-center justify-between"><span class="font-medium text-gray-200">16. Pantera Rosa</span><div class="flex items-center gap-2"><strong class="text-emerald-400">25.000 GS.</strong><button onclick="addToCart('Pantera Rosa', 25000)" class="bg-emerald-500/10 hover:bg-emerald-500 hover:text-black text-emerald-400 border border-emerald-500/30 px-2.5 py-1 rounded-lg cursor-pointer">+</button></div></div>
+                    <div class="food-item bg-[#0B0D0C] border border-emerald-900/30 rounded-xl p-3 flex items-center justify-between"><span class="font-medium text-gray-200">17. Sangría Jarra</span><div class="flex items-center gap-2"><strong class="text-emerald-400">45.000 GS.</strong><button onclick="addToCart('Sangría Jarra', 45000)" class="bg-emerald-500/10 hover:bg-emerald-500 hover:text-black text-emerald-400 border border-emerald-500/30 px-2.5 py-1 rounded-lg cursor-pointer">+</button></div></div>
+                    <div class="food-item bg-[#0B0D0C] border border-emerald-900/30 rounded-xl p-3 flex items-center justify-between"><span class="font-medium text-gray-200">18. Frutos Rojos</span><div class="flex items-center gap-2"><strong class="text-emerald-400">25.000 GS.</strong><button onclick="addToCart('Frutos Rojos', 25000)" class="bg-emerald-500/10 hover:bg-emerald-500 hover:text-black text-emerald-400 border border-emerald-500/30 px-2.5 py-1 rounded-lg cursor-pointer">+</button></div></div>
+                </div>
+            </div>
 
         </div>
+
     </main>
 
-    <!-- BARRA FIJA INFERIOR -->
+    <!-- MODAL DE VISTA PREVIA DE LAS FOTOS -->
+    <div id="original-menus-modal" onclick="if(event.target === this) closeOriginalMenusModal()" class="fixed inset-0 z-[60] bg-black/85 backdrop-blur-sm hidden flex items-center justify-center p-4 overflow-y-auto">
+        <div class="bg-[#141816] border border-emerald-500/50 rounded-2xl max-w-5xl w-full p-5 shadow-2xl my-auto">
+            <div class="flex items-center justify-between pb-3 border-b border-emerald-900/40 mb-4">
+                <div>
+                    <h3 class="font-bold text-lg text-white">📸 Galería de Platos y Pizzas - Villa Hayes Food Park</h3>
+                    <p class="text-xs text-gray-400">Fotos de referencia cargadas para el menú digital</p>
+                </div>
+                <button onclick="closeOriginalMenusModal()" class="text-gray-400 hover:text-white bg-[#0B0D0C] border border-emerald-900/50 w-8 h-8 rounded-lg flex items-center justify-center text-sm font-bold cursor-pointer">✕</button>
+            </div>
+            <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-3 text-xs">
+                <div class="bg-[#0B0D0C] border border-emerald-900/30 rounded-xl overflow-hidden">
+                    <img src="img/pizza-muzzarella.jpeg" alt="Pizza Muzzarella" onclick="openLightbox(this.src, 'Pizza Muzzarella')" class="w-full h-28 object-cover cursor-pointer">
+                    <p class="p-2 font-semibold text-emerald-400">Pizza Muzzarella</p>
+                </div>
+                <div class="bg-[#0B0D0C] border border-emerald-900/30 rounded-xl overflow-hidden">
+                    <img src="img/pizza-choclo.jpeg" alt="Pizza Choclo" onclick="openLightbox(this.src, 'Pizza Choclo')" class="w-full h-28 object-cover cursor-pointer">
+                    <p class="p-2 font-semibold text-emerald-400">Pizza Choclo</p>
+                </div>
+                <div class="bg-[#0B0D0C] border border-emerald-900/30 rounded-xl overflow-hidden">
+                    <img src="img/pizza-napolitana.jpeg" alt="Pizza Napolitana" onclick="openLightbox(this.src, 'Pizza Napolitana')" class="w-full h-28 object-cover cursor-pointer">
+                    <p class="p-2 font-semibold text-emerald-400">Pizza Napolitana</p>
+                </div>
+                <div class="bg-[#0B0D0C] border border-emerald-900/30 rounded-xl overflow-hidden">
+                    <img src="img/pizza-cuatro-quesos.jpeg" alt="Pizza Cuatro Quesos" onclick="openLightbox(this.src, 'Pizza Cuatro Quesos')" class="w-full h-28 object-cover cursor-pointer">
+                    <p class="p-2 font-semibold text-emerald-400">Pizza Cuatro Quesos</p>
+                </div>
+                <div class="bg-[#0B0D0C] border border-emerald-900/30 rounded-xl overflow-hidden">
+                    <img src="img/pizza-jamon.jpeg" alt="Pizza Jamón y Aceitunas" onclick="openLightbox(this.src, 'Pizza Jamón y Aceitunas')" class="w-full h-28 object-cover cursor-pointer">
+                    <p class="p-2 font-semibold text-emerald-400">Pizza Jamón</p>
+                </div>
+                <div class="bg-[#0B0D0C] border border-emerald-900/30 rounded-xl overflow-hidden">
+                    <img src="img/pizza-pepperoni.jpeg" alt="Pizza Pepperoni y Panceta" onclick="openLightbox(this.src, 'Pizza Pepperoni y Panceta')" class="w-full h-28 object-cover cursor-pointer">
+                    <p class="p-2 font-semibold text-emerald-400">Pizza Pepperoni</p>
+                </div>
+                <div class="bg-[#0B0D0C] border border-emerald-900/30 rounded-xl overflow-hidden">
+                    <img src="img/hamburguesa-doble.jpeg" alt="Hamburguesa Doble Carne" onclick="openLightbox(this.src, 'Hamburguesa Doble Carne')" class="w-full h-28 object-cover cursor-pointer">
+                    <p class="p-2 font-semibold text-emerald-400">Hamburguesa Doble</p>
+                </div>
+                <div class="bg-[#0B0D0C] border border-emerald-900/30 rounded-xl overflow-hidden">
+                    <img src="img/lomito-arabe.jpeg" alt="Lomito Árabe" onclick="openLightbox(this.src, 'Lomito Árabe')" class="w-full h-28 object-cover cursor-pointer">
+                    <p class="p-2 font-semibold text-emerald-400">Lomito Árabe</p>
+                </div>
+            </div>
+            <p class="text-[11px] text-gray-500 mt-4">Archivos esperados en <code class="text-emerald-400">img/</code>: <code class="text-emerald-400">logo-villa-hayes.jpeg</code>, <code class="text-emerald-400">pizza-muzzarella.jpeg</code>, <code class="text-emerald-400">pizza-choclo.jpeg</code>, <code class="text-emerald-400">pizza-napolitana.jpeg</code>, <code class="text-emerald-400">pizza-cuatro-quesos.jpeg</code>, <code class="text-emerald-400">pizza-jamon.jpeg</code>, <code class="text-emerald-400">pizza-pepperoni.jpeg</code>, <code class="text-emerald-400">hamburguesa-doble.jpeg</code>, <code class="text-emerald-400">hamburguesa-especial.jpeg</code>, <code class="text-emerald-400">lomito-arabe.jpeg</code>, <code class="text-emerald-400">sandwiches-lomito.jpeg</code>, <code class="text-emerald-400">sandwiches-lomito-especial.jpeg</code>, <code class="text-emerald-400">sandwiches-pollo.jpeg</code>, <code class="text-emerald-400">papas-bacon-cheddar.jpeg</code> y <code class="text-emerald-400">parrillita.jpeg</code>.</p>
+        </div>
+    </div>
+
+    <!-- LIGHTBOX PARA AMPLIAR IMÁGENES -->
+    <div id="lightbox-modal" onclick="closeLightbox()" class="fixed inset-0 z-[70] bg-black/90 backdrop-blur-sm hidden flex flex-col items-center justify-center p-4 cursor-pointer">
+        <button onclick="closeLightbox()" class="absolute top-5 right-5 text-white bg-[#141816] border border-emerald-500/40 w-10 h-10 rounded-xl flex items-center justify-center font-bold cursor-pointer">✕</button>
+        <img id="lightbox-img" src="" alt="" class="max-h-[80vh] max-w-full rounded-2xl border border-emerald-500/40 shadow-2xl object-contain">
+        <p id="lightbox-caption" class="text-sm font-bold text-emerald-400 mt-3"></p>
+    </div>
+
+    <!-- VENTANA FLOTANTE DE CONFIRMACIÓN DE PEDIDO -->
+    <div id="order-drawer" class="fixed bottom-20 left-1/2 -translate-x-1/2 z-50 w-[calc(100%-2rem)] max-w-xl bg-[#141816] rounded-2xl border border-emerald-500/50 p-5 shadow-2xl emerald-glow hidden">
+        <div class="flex items-center justify-between pb-3 border-b border-emerald-900/40">
+            <div class="flex items-center gap-2">
+                <h3 class="font-bold text-lg text-white flex items-center gap-2">🛒 Tu Pedido</h3>
+                <span id="cart-count" class="bg-emerald-500 text-black text-xs font-bold px-2.5 py-0.5 rounded-full">0</span>
+            </div>
+            <button onclick="toggleOrderDrawer(false)" aria-label="Cerrar ventana de pedido" class="text-gray-400 hover:text-white bg-[#0B0D0C] hover:bg-emerald-950/50 border border-emerald-900/50 w-8 h-8 rounded-lg flex items-center justify-center text-sm font-bold cursor-pointer">
+                ✕
+            </button>
+        </div>
+
+        <div id="cart-items" class="divide-y divide-emerald-900/20 max-h-56 overflow-y-auto my-3 pr-1 space-y-2">
+            <p class="text-xs text-gray-500 text-center py-6">Tu carrito está vacío.<br>Selecciona tus platos favoritos.</p>
+        </div>
+
+        <div class="border-t border-emerald-900/40 pt-3 space-y-3">
+            <div class="flex justify-between items-center text-sm">
+                <span class="text-gray-400">Total estimado:</span>
+                <span id="cart-total" class="font-bold text-lg text-emerald-400">0 GS.</span>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+                <input type="text" id="client-name" placeholder="Tu Nombre y Apellido" class="w-full bg-[#0B0D0C] text-sm text-gray-200 placeholder-gray-500 px-3 py-2 rounded-xl border border-emerald-900/60 focus:outline-none focus:border-emerald-500">
+                <input type="text" id="client-table" placeholder="Nro. de Mesa o 'Delivery'" class="w-full bg-[#0B0D0C] text-sm text-gray-200 placeholder-gray-500 px-3 py-2 rounded-xl border border-emerald-900/60 focus:outline-none focus:border-emerald-500">
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-2">
+                <button onclick="sendWhatsAppOrder()" class="sm:col-span-2 w-full bg-emerald-500 hover:bg-emerald-400 text-black font-bold py-3 px-4 rounded-xl transition-all shadow-lg flex items-center justify-center gap-2 text-sm uppercase tracking-wider cursor-pointer">
+                    📱 Enviar Pedido por WhatsApp
+                </button>
+                <button onclick="window.print()" class="w-full bg-[#0B0D0C] hover:bg-emerald-950/40 text-emerald-400 border border-emerald-900/60 font-semibold py-2.5 px-3 rounded-xl transition-all text-xs flex items-center justify-center gap-1.5 cursor-pointer">
+                    🖨️ Imprimir
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- BARRA FIJA INFERIOR SIEMPRE VISIBLE SOBRE EL MENÚ -->
     <div class="fixed bottom-0 inset-x-0 z-50 bg-[#0B0D0C]/95 backdrop-blur-md border-t border-emerald-500/40 px-4 py-3 shadow-2xl">
         <div class="max-w-7xl mx-auto flex items-center justify-between gap-3">
             <div class="flex items-center gap-3 min-w-0">
@@ -429,6 +737,7 @@
                     <span id="bar-total" class="font-extrabold text-emerald-400 text-sm sm:text-base">0 GS.</span>
                 </div>
             </div>
+
             <button onclick="toggleOrderDrawer()" class="bg-emerald-500 hover:bg-emerald-400 text-black font-extrabold text-xs sm:text-sm px-4 py-2.5 rounded-xl transition-all shadow-lg flex items-center gap-2 cursor-pointer shrink-0">
                 <span id="bar-toggle-label">Ver / Confirmar Pedido</span>
                 <span id="bar-arrow">▲</span>
@@ -436,7 +745,358 @@
         </div>
     </div>
 
-    <!-- ... MODALES, LIGHTBOX Y SCRIPT DE CARRITO ... -->
+    <!-- FOOTER -->
+    <footer class="bg-[#101412] border-t border-emerald-900/30 py-6 mt-12 text-center text-xs text-gray-500">
+        <p class="font-medium text-gray-400">Villa Hayes Food Park © 2026</p>
+    </footer>
+
+    <!-- SCRIPTS -->
+    <script>
+        let cart = [];
+        let isDrawerOpen = false;
+
+        const fallbackImages = {
+            "img/logo-villa-hayes.jpeg": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=400&q=80",
+            "img/pizza-muzzarella.jpeg": "https://images.unsplash.com/photo-1574071318508-1cdbab80d002?auto=format&fit=crop&w=800&q=80",
+            "img/pizza-choclo.jpeg": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=800&q=80",
+            "img/pizza-napolitana.jpeg": "https://images.unsplash.com/photo-1604382354936-07c5d9983bd3?auto=format&fit=crop&w=800&q=80",
+            "img/pizza-cuatro-quesos.jpeg": "https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=800&q=80",
+            "img/pizza-jamon.jpeg": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=800&q=80",
+            "img/pizza-pepperoni.jpeg": "https://images.unsplash.com/photo-1628840042765-356cda07504e?auto=format&fit=crop&w=800&q=80",
+            "img/hamburguesa-doble.jpeg": "https://images.unsplash.com/photo-1594212699903-ec8a3eca50f5?auto=format&fit=crop&w=800&q=80",
+            "img/hamburguesa-especial.jpeg": "https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=800&q=80",
+            "img/lomito-arabe.jpeg": "https://images.unsplash.com/photo-1529006557810-274b9b2fc783?auto=format&fit=crop&w=800&q=80",
+            "img/sandwiches-lomito.jpeg": "https://images.unsplash.com/photo-1553909489-cd47e0907980?auto=format&fit=crop&w=800&q=80",
+            "img/sandwiches-lomito-especial.jpeg": "https://images.unsplash.com/photo-1528735602780-2552fd46c7af?auto=format&fit=crop&w=800&q=80",
+            "img/sandwiches-pollo.jpeg": "https://images.unsplash.com/photo-1606755962773-d324e0a13086?auto=format&fit=crop&w=800&q=80",
+            "img/papas-bacon-cheddar.jpeg": "https://images.unsplash.com/photo-1585109649139-366815a0d713?auto=format&fit=crop&w=800&q=80",
+            "img/parrillita.jpeg": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=800&q=80"
+        };
+
+        function setupImageFallbacks() {
+            document.querySelectorAll('img').forEach(img => {
+                const srcAttr = img.getAttribute('src');
+                if (fallbackImages[srcAttr]) {
+                    img.onerror = function () {
+                        this.onerror = null;
+                        this.src = fallbackImages[srcAttr];
+                    };
+                }
+            });
+        }
+
+        const pizzaPricing = {
+            "Muzzarella": {
+                base: { "8": 45000, "12": 65000 },
+                crustExtra: { "8": 10000, "12": 10000 }
+            },
+            "Pepperoni": {
+                base: { "8": 55000, "12": 75000 },
+                crustExtra: { "8": 10000, "12": 10000 }
+            },
+            "Choclo": {
+                base: { "8": 50000, "12": 70000 },
+                crustExtra: { "8": 10000, "12": 10000 }
+            },
+            "Mexicana": {
+                base: { "8": 65000, "12": 80000 },
+                crustExtra: { "8": 5000, "12": 10000 }
+            },
+            "Jamón y Queso": {
+                base: { "8": 50000, "12": 70000 },
+                crustExtra: { "8": 15000, "12": 10000 }
+            },
+            "Catupollo": {
+                base: { "8": 65000, "12": 75000 },
+                crustExtra: { "8": 5000, "12": 10000 }
+            },
+            "Napolitana": {
+                base: { "8": 55000, "12": 75000 },
+                crustExtra: { "8": 10000, "12": 10000 }
+            },
+            "Catupiri": {
+                base: { "8": 60000, "12": 75000 },
+                crustExtra: { "8": 5000, "12": 10000 }
+            },
+            "Panceta y Cheddar": {
+                base: { "8": 65000, "12": 80000 },
+                crustExtra: { "8": 5000, "12": 10000 }
+            },
+            "Palmitos": {
+                base: { "8": 60000, "12": 75000 },
+                crustExtra: { "8": 5000, "12": 10000 }
+            },
+            "Katucarne": {
+                base: { "8": 65000, "12": 75000 },
+                crustExtra: { "8": 5000, "12": 15000 }
+            },
+            "Carnívora": {
+                base: { "8": 65000, "12": 80000 },
+                crustExtra: { "8": 5000, "12": 10000 }
+            },
+            "Vegetariana": {
+                base: { "8": 60000, "12": 75000 },
+                crustExtra: { "8": 5000, "12": 10000 }
+            },
+            "Champignones a la Crema": {
+                base: { "8": 60000, "12": 75000 },
+                crustExtra: { "8": 5000, "12": 10000 }
+            },
+            "Cuatro Quesos": {
+                base: { "8": 60000, "12": 75000 },
+                crustExtra: { "8": 5000, "12": 10000 }
+            }
+        };
+
+        function openLightbox(src, caption = '') {
+            const modal = document.getElementById('lightbox-modal');
+            const img = document.getElementById('lightbox-img');
+            const cap = document.getElementById('lightbox-caption');
+            img.src = src;
+            cap.textContent = caption;
+            modal.classList.remove('hidden');
+        }
+
+        function closeLightbox() {
+            document.getElementById('lightbox-modal').classList.add('hidden');
+        }
+
+        function openOriginalMenusModal() {
+            document.getElementById('original-menus-modal').classList.remove('hidden');
+        }
+
+        function closeOriginalMenusModal() {
+            document.getElementById('original-menus-modal').classList.add('hidden');
+        }
+
+        function toggleOrderDrawer(forceState = null) {
+            const drawer = document.getElementById('order-drawer');
+            const arrow = document.getElementById('bar-arrow');
+            const label = document.getElementById('bar-toggle-label');
+
+            isDrawerOpen = forceState !== null ? forceState : !isDrawerOpen;
+            drawer.classList.toggle('hidden', !isDrawerOpen);
+            arrow.textContent = isDrawerOpen ? '▼' : '▲';
+            label.textContent = isDrawerOpen ? 'Ocultar Pedido' : 'Ver / Confirmar Pedido';
+        }
+
+        function initPizzaFlavorSelectors() {
+            const f1 = document.getElementById('flavor-1');
+            const f2 = document.getElementById('flavor-2');
+
+            Object.keys(pizzaPricing).forEach(name => {
+                const opt1 = document.createElement('option');
+                opt1.value = name;
+                opt1.textContent = name;
+                f1.appendChild(opt1);
+
+                const opt2 = document.createElement('option');
+                opt2.value = name;
+                opt2.textContent = name;
+                f2.appendChild(opt2);
+            });
+
+            updateHalfPizzaUI();
+        }
+
+        function calculateHalfPizzaPrice() {
+            const f1 = document.getElementById('flavor-1').value;
+            const f2 = document.getElementById('flavor-2').value;
+            const size = document.getElementById('half-size').value;
+            const crust = document.getElementById('half-crust').value;
+
+            if (!f1 || !f2) return undefined;
+
+            const p1Base = pizzaPricing[f1].base[size];
+            const p2Base = pizzaPricing[f2].base[size];
+            const p1Crust = crust === 'con' ? pizzaPricing[f1].crustExtra[size] : 0;
+            const p2Crust = crust === 'con' ? pizzaPricing[f2].crustExtra[size] : 0;
+
+            return ((p1Base + p1Crust) / 2) + ((p2Base + p2Crust) / 2);
+        }
+
+        function updateHalfPizzaUI() {
+            const f1 = document.getElementById('flavor-1').value;
+            const f2 = document.getElementById('flavor-2').value;
+            const size = document.getElementById('half-size').value;
+            const crust = document.getElementById('half-crust').value;
+            const crustLabel = crust === 'con' ? 'Con Borde' : 'Sin Borde';
+
+            const priceLabelEl = document.getElementById('half-pizza-price-label');
+            const priceEl = document.getElementById('half-pizza-price');
+            const summaryEl = document.getElementById('half-pizza-summary');
+
+            const calculatedPrice = calculateHalfPizzaPrice();
+
+            if (calculatedPrice === undefined) {
+                priceLabelEl.textContent = `Precio (${crustLabel}):`;
+                priceEl.textContent = 'Elige 2 sabores';
+                priceEl.className = 'font-bold text-emerald-400 text-sm';
+            } else {
+                priceLabelEl.textContent = `Precio (${crustLabel}):`;
+                priceEl.textContent = `${calculatedPrice.toLocaleString()} GS.`;
+                priceEl.className = 'font-extrabold text-emerald-400 text-base';
+            }
+
+            if (!f1 && !f2) {
+                summaryEl.textContent = `Base: ${size} Porciones · ${crustLabel}. Elige 2 sabores.`;
+            } else if (f1 && !f2) {
+                summaryEl.textContent = `Sabor 1: ${f1} · Falta Sabor 2 (${size} P. ${crustLabel}).`;
+            } else if (!f1 && f2) {
+                summaryEl.textContent = `Falta Sabor 1 · Sabor 2: ${f2} (${size} P. ${crustLabel}).`;
+            } else {
+                summaryEl.textContent = `½ ${f1} + ½ ${f2} (${size} P. ${crustLabel})`;
+            }
+        }
+
+        function addHalfPizzaToCart() {
+            const f1 = document.getElementById('flavor-1').value;
+            const f2 = document.getElementById('flavor-2').value;
+            const size = document.getElementById('half-size').value;
+            const crust = document.getElementById('half-crust').value;
+            const crustLabel = crust === 'con' ? 'Con Borde' : 'Sin Borde';
+
+            if (!f1 || !f2) {
+                alert("Por favor selecciona los 2 sabores para tu pizza de 2 sabores.");
+                return;
+            }
+
+            const price = calculateHalfPizzaPrice();
+            const itemName = `Pizza 2 Sabores: ½ ${f1} + ½ ${f2} (${size} P. ${crustLabel})`;
+            addToCart(itemName, price);
+        }
+
+        function addToCart(name, price, customLabel = null) {
+            const existing = cart.find(item => item.name === name);
+            if (existing) {
+                existing.qty += 1;
+            } else {
+                cart.push({ name, price, qty: 1, customLabel });
+            }
+            updateCartUI();
+        }
+
+        function changeQty(index, delta) {
+            cart[index].qty += delta;
+            if (cart[index].qty <= 0) {
+                cart.splice(index, 1);
+            }
+            updateCartUI();
+        }
+
+        function updateCartUI() {
+            const cartContainer = document.getElementById('cart-items');
+            const cartCount = document.getElementById('cart-count');
+            const cartTotal = document.getElementById('cart-total');
+            const barCount = document.getElementById('bar-count');
+            const barTotal = document.getElementById('bar-total');
+
+            let totalCount = cart.reduce((sum, item) => sum + item.qty, 0);
+            let totalPrice = cart.reduce((sum, item) => sum + (item.price ? item.price * item.qty : 0), 0);
+            let hasConsultItem = cart.some(item => item.price === null);
+
+            const formattedTotal = hasConsultItem
+                ? `${totalPrice.toLocaleString()} GS. + a consultar`
+                : `${totalPrice.toLocaleString()} GS.`;
+
+            cartCount.textContent = totalCount;
+            cartTotal.textContent = formattedTotal;
+            barCount.textContent = totalCount;
+            barTotal.textContent = formattedTotal;
+
+            if (cart.length === 0) {
+                cartContainer.innerHTML = `<p class="text-xs text-gray-500 text-center py-6">Tu carrito está vacío.<br>Selecciona tus platos favoritos.</p>`;
+                return;
+            }
+
+            cartContainer.innerHTML = '';
+            cart.forEach((item, index) => {
+                const el = document.createElement('div');
+                el.className = "py-2 flex justify-between items-center text-xs";
+                const priceLabel = item.price === null
+                    ? `<p class="text-gray-400 italic">${item.customLabel || 'Precio a consultar'}</p>`
+                    : `<p class="text-emerald-400 font-medium">${(item.price * item.qty).toLocaleString()} GS.</p>`;
+
+                el.innerHTML = `
+                    <div class="flex-1 pr-2">
+                        <p class="font-semibold text-gray-200">${item.name}</p>
+                        ${priceLabel}
+                    </div>
+                    <div class="flex items-center gap-2 bg-[#0B0D0C] border border-emerald-900/50 rounded-lg p-1">
+                        <button onclick="changeQty(${index}, -1)" class="w-5 h-5 flex items-center justify-center text-gray-400 hover:text-white cursor-pointer">-</button>
+                        <span class="font-bold text-white px-1">${item.qty}</span>
+                        <button onclick="changeQty(${index}, 1)" class="w-5 h-5 flex items-center justify-center text-gray-400 hover:text-white cursor-pointer">+</button>
+                    </div>
+                `;
+                cartContainer.appendChild(el);
+            });
+        }
+
+        function filterMenu() {
+            const term = document.getElementById('searchInput').value.toLowerCase();
+            const sections = document.querySelectorAll('.menu-section');
+
+            sections.forEach(section => {
+                const items = section.querySelectorAll('.food-item');
+                let sectionHasMatch = false;
+
+                items.forEach(item => {
+                    const text = item.textContent.toLowerCase();
+                    if (text.includes(term)) {
+                        item.style.display = "";
+                        sectionHasMatch = true;
+                    } else {
+                        item.style.display = "none";
+                    }
+                });
+
+                section.style.display = (sectionHasMatch || term === "") ? "block" : "none";
+            });
+        }
+
+        function sendWhatsAppOrder() {
+            if (cart.length === 0) {
+                alert("Por favor selecciona al menos un plato o bebida antes de enviar tu pedido.");
+                return;
+            }
+
+            const name = document.getElementById('client-name').value.trim();
+            const table = document.getElementById('client-table').value.trim();
+
+            if (!name) {
+                alert("Por favor ingresa tu nombre y apellido.");
+                document.getElementById('client-name').focus();
+                return;
+            }
+
+            let message = `*¡Nuevo Pedido - Villa Hayes Food Park!* 🍔\n\n`;
+            message += `👤 *Cliente:* ${name}\n`;
+            message += `📍 *Mesa / Ubicación:* ${table || 'No especificada'}\n\n`;
+            message += `--------------------------------\n`;
+            
+            cart.forEach(item => {
+                const itemTotal = item.price === null
+                    ? `*${item.customLabel || 'Precio a consultar'}*`
+                    : `*${(item.price * item.qty).toLocaleString()} GS.*`;
+                message += `• ${item.qty}x ${item.name} - ${itemTotal}\n`;
+            });
+
+            let totalPrice = cart.reduce((sum, item) => sum + (item.price ? item.price * item.qty : 0), 0);
+            let hasConsultItem = cart.some(item => item.price === null);
+            message += `--------------------------------\n`;
+            message += hasConsultItem
+                ? `💰 *TOTAL A PAGAR: ${totalPrice.toLocaleString()} GS. (+ ítems a consultar)*`
+                : `💰 *TOTAL A PAGAR: ${totalPrice.toLocaleString()} GS.*`;
+
+            const phoneNumber = "595987585014"; 
+            const url = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(message)}`;
+            window.open(url, '_blank');
+        }
+
+        setupImageFallbacks();
+        initPizzaFlavorSelectors();
+    </script>
 </body>
 </html>
+
 
